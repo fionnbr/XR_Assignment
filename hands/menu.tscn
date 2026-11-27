@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://cbqs0s3jw6hku"]
+
+[ext_resource type="PackedScene" uid="uid://2i1nqhynnlm0" path="res://hands/button.tscn" id="1_wx8nc"]
+[ext_resource type="PackedScene" uid="uid://cf4fvq6d5wdue" path="res://hands/label.tscn" id="2_pwn8x"]
+
+[node name="menu" type="Node3D" unique_id=158736420]
+
+[node name="record" parent="." unique_id=1119412009 instance=ExtResource("1_wx8nc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.59329855, 0.38707995, -0.49527264)
+behavior = 1
+
+[node name="label7" parent="." unique_id=258155036 instance=ExtResource("2_pwn8x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.59707594, 0.30735976, -0.49527264)
+text = "RECORD"
+horizontal_alignment = 1
+
+[node name="play" parent="." unique_id=1322058578 instance=ExtResource("1_wx8nc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.74835205, 0.38707995, -0.49527264)
+
+[node name="label8" parent="." unique_id=56290215 instance=ExtResource("2_pwn8x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.75212944, 0.30735976, -0.49527264)
+text = "PLAY"
+horizontal_alignment = 1
+
+[node name="learn" parent="." unique_id=1836172881 instance=ExtResource("1_wx8nc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35073173, 0, -0.48942775)
+
+[node name="test" parent="." unique_id=1988892392 instance=ExtResource("1_wx8nc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.020800903, 0, -0.49851513)
+
+[node name="toggle" parent="." unique_id=319186292 instance=ExtResource("1_wx8nc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7538369, 0, -0.48065484)
+behavior = 1
+
+[node name="label4" parent="." unique_id=312597088 instance=ExtResource("2_pwn8x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35123777, 0.06802264, -0.49143922)
+text = "LEARN"
+horizontal_alignment = 1
+
+[node name="label5" parent="." unique_id=70080243 instance=ExtResource("2_pwn8x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.019355774, 0.06802264, -0.49143922)
+text = "TEST
+"
+horizontal_alignment = 1
+
+[node name="label3" parent="." unique_id=1451315953 instance=ExtResource("2_pwn8x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.28142488, 0.2808963, -0.49108338)
+text = "Found Footage"
+font_size = 66
+
+[node name="label" type="Label3D" parent="." unique_id=209440757]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.251988)
+
+[node name="label2" type="Label3D" parent="." unique_id=384136158]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.786191)
+
+[node name="on_off" parent="." unique_id=645398427 instance=ExtResource("1_wx8nc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35073173, 0, -2.4442)
