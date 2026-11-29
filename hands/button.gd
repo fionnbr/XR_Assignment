@@ -11,6 +11,8 @@ enum BType {IN_OUT, TOGGLE}
 
 @export var state = false
 
+@export var button_value: PackedScene
+
 signal value_changed(new_value:bool)
 
 func _ready() -> void:
@@ -39,7 +41,12 @@ func _on_area_entered(area: Area3D) -> void:
 			value_changed.emit(state)
 
 			$MeshInstance3D.get_surface_override_material(0).albedo_color = out_color 
-
+	var path = get_meta("button_value")
+	
+	var new_scene = load(path) as PackedScene
+	
+	get_tree().root.get_node("root").load_scene(new_scene)
+	
 	pass # Replace with function body.
 
 
