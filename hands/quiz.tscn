@@ -1,3 +1,17 @@
 [gd_scene format=3 uid="uid://0bo7t8ydrg2d"]
 
+[ext_resource type="PackedScene" uid="uid://2i1nqhynnlm0" path="res://hands/button.tscn" id="1_r0dpp"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_0mieg"]
+
 [node name="quiz" type="Node3D" unique_id=1616884629]
+
+[node name="Node3D" type="Node3D" parent="." unique_id=467821925]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Node3D" unique_id=437573129]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.13935715, 0.23887932, -5.597126)
+mesh = SubResource("BoxMesh_0mieg")
+
+[node name="learn" parent="." unique_id=1119412009 instance=ExtResource("1_r0dpp")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13942042, -0.2442959)
+metadata/button_value = "res://hands/menu.tscn"
