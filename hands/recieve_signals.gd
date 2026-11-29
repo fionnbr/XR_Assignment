@@ -7,8 +7,8 @@ var is_recording := false
 var recorded_frames: PackedVector2Array = []
 
 func _ready() -> void:
-	$"../label".text = str($"../on_off".state)
-	$"../label2".text = str($"../toggle".state)
+	#$"../label".text = str($"../on_off".state)
+	#$"../label2".text = str($"../toggle".state)
 	
 	var gen = AudioStreamGenerator.new()
 	gen.mix_rate = AudioServer.get_input_mix_rate()
@@ -18,14 +18,14 @@ func _ready() -> void:
 	playback = player.get_stream_playback()
 	AudioServer.set_input_device_active(true)
 
-func _on_button_1_value_changed(new_value:bool) -> void:
-	$"../label".text = str(new_value)
-	pass # Replace with function body.
+#func _on_button_1_value_changed(new_value:bool) -> void:
+#	$"../label".text = str(new_value)
+#	pass # Replace with function body.
 
 
-func _on_button_2_value_changed(new_value: bool) -> void:
-	$"../label2".text = str(new_value)
-	pass # Replace with function body.
+#func _on_button_2_value_changed(new_value: bool) -> void:
+#	$"../label2".text = str(new_value)
+#	pass # Replace with function body.
 
 
 
@@ -43,17 +43,17 @@ var wav: AudioStreamWAV = null
 
 var _bake_thread: Thread = null
 
-func _on_record_value_changed(new_value: bool) -> void:
-	if new_value:
-		recorded_frames.clear()
-		wav = null
-		is_recording = true
-	else:
-		is_recording = false
-		_bake_thread = Thread.new()
-		_bake_thread.start(_bake_wav)
-		_bake_wav()
-	$"../label7".text = "RECORDING..." if is_recording else "RECORD"
+#func _on_record_value_changed(new_value: bool) -> void:
+#	if new_value:
+#		recorded_frames.clear()
+#		wav = null
+#		is_recording = true
+#	else:
+#		is_recording = false
+#		_bake_thread = Thread.new()
+#		_bake_thread.start(_bake_wav)
+#		_bake_wav()
+#	$"../label7".text = "RECORDING..." if is_recording else "RECORD"
 
 func _bake_wav() -> void:
 	if recorded_frames.is_empty():
