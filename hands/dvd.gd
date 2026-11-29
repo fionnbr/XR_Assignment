@@ -1,5 +1,13 @@
 extends Area3D
 
+@export var id: String
+@export var cover: String
+@export var title: String
+@export var model: String
+@export var text1: String
+@export var text2: String
+@export var img1: String
+@export var img2: String
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

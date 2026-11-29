@@ -6,19 +6,37 @@ var dvd_scene = preload("res://hands/dvd.tscn")
 @export var shelves = 3
 @export var bluray = 5
 
-
+var setup = "res://assets/setup.json"
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	var x = -0.4
 	var y = 0.25
 	
+	var parsed = get_json(setup)
+	
+	var films = parsed.get("films", [])
+	
+	var id = 1
+	
 	for row in range(shelves):
 		for col in range(bluray):
+			var current_id = str(id) 
+			
+			
 			var dvd = dvd_scene.instantiate()
 			
 			add_child(dvd)
-
+			
+			dvd.id = current_id
+			dvd.title = films[current_id]["name"]
+			dvd.cover = films[current_id]["cover"]
+			dvd.model = films[current_id]["model"]
+			dvd.text1 = films[current_id]["text1"]
+			dvd.text2 = films[current_id]["text2"]
+			dvd.img1 = films[current_id]["img1"]
+			dvd.img2 = films[current_id]["img2"]
+			
 			var pos = Vector3(x, y, 0.1)
 			dvd.position = pos
 			
@@ -36,34 +54,31 @@ func _ready() -> void:
 			mesh.material_override = mat
 			
 			var text = dvd.get_node("spine")
-			text.text = "Lorem"
+			text.text = dvd.title
 			
 			var cover = dvd.get_node("cover")
-			var img = load("res://assets/dvd/covers/film1.jpg") as Texture2D
+			var img = load(dvd.cover) as Texture2D
 			cover.texture = img
+			
+			
+			id += 1
 			
 		x = -0.4
 		y -= 0.25
 	
 	pass
-#for row in range(rows):
-#		for col in range(cols):
-#			var brick = brick_scene.instantiate()
-#			brick.name = "brick"
-#			add_child(brick)
-#
-#			var pos = Vector3(col, row, 0)
-#			brick.position = pos
-#			
-#			var m = StandardMaterial3D.new()
-#			var h = ((row * cols) + col) / (float)(rows * cols)
-#			set operation subtraction
-#			shader
-#			add one here to do the metadata for name like id 1 or smth
-#			m.albedo_color = Color.from_hsv(h, 1, 1)
-#			var mesh:MeshInstance3D = brick.get_node("MeshInstance3D")
-#			mesh.set_surface_override_material(0, m)
-#
+
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
+	
+	
+func get_json(path:String) -> Dictionary:
+	var file =FileAccess.open(path, FileAccess.READ)
+	
+	var content = file.get_as_text()
+	file.close()
+	
+	var json = JSON.parse_string(content)
+	
+	return json
