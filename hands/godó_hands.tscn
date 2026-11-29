@@ -11,7 +11,6 @@
 [ext_resource type="Script" uid="uid://e0tg3ajyvad4" path="res://hands/hand.gd" id="7_2sspw"]
 [ext_resource type="PackedScene" uid="uid://daau5eux8smmy" path="res://hands/learning.tscn" id="7_osuj2"]
 [ext_resource type="Script" uid="uid://muj58x3jqroj" path="res://addons/hand_pose_detector/hand_pose_detector.gd" id="8_osuj2"]
-[ext_resource type="PackedScene" uid="uid://2i1nqhynnlm0" path="res://hands/button.tscn" id="8_rno2n"]
 [ext_resource type="Resource" uid="uid://ckjd0xa2a240p" path="res://addons/hand_pose_detector/poses/standard_pose_set.tres" id="9_x7nt5"]
 [ext_resource type="Script" uid="uid://8qemx50ogm7m" path="res://addons/hand_pose_detector/hand_pose_controller.gd" id="10_g5fh6"]
 [ext_resource type="Script" uid="uid://by434t17106ou" path="res://addons/hand_pose_detector/hand_pose_action.gd" id="11_cvdvv"]
@@ -213,13 +212,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9041696, 0.19271566, -0.47
 [node name="menu" parent="content" unique_id=158736420 instance=ExtResource("6_2sspw")]
 
 [node name="learning" parent="content" unique_id=1751492100 instance=ExtResource("7_osuj2")]
-transform = Transform3D(-0.9999999, 0, -1.5099579e-07, 0, 1, 0, 1.5099579e-07, 0, -0.9999999, -0.011562347, 0, 0.8634476)
-
-[node name="on_off" parent="content" unique_id=1119412009 instance=ExtResource("8_rno2n")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35073173, 0, -2.4442)
-
-[node name="label" type="Label3D" parent="content" unique_id=883038789]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.251988)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0018291771, 0, 0)
 
 [node name="XROrigin3D" type="XROrigin3D" parent="." unique_id=811185315]
 

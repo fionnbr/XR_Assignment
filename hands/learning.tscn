@@ -9,5 +9,10 @@
 transform = Transform3D(-0.0039466955, 0, -0.9999922, 0, 1, 0, 0.9999922, 0, -0.0039466955, 0.9275056, 0, 0)
 
 [node name="learn" parent="." unique_id=1119412009 instance=ExtResource("2_72wtd")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.18840843, 0.18707794, 0.14092726)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.034977674, 0.18707794, -0.27337942)
 metadata/button_value = "res://hands/menu.tscn"
+
+[node name="Label3D" type="Label3D" parent="learn" unique_id=1918570435]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.07966393, 0)
+text = "Menu"
+font_size = 10

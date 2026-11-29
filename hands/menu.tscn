@@ -15,19 +15,25 @@ metadata/button_value = "res://hands/quiz.tscn"
 
 [node name="label4" parent="." unique_id=312597088 instance=ExtResource("2_pwn8x")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35123777, 0.06802264, -0.49143922)
+modulate = Color(6.4360003, 6.4360003, 6.4360003, 0.792)
 text = "LEARN"
+outline_size = 10
 horizontal_alignment = 1
 
 [node name="label5" parent="." unique_id=70080243 instance=ExtResource("2_pwn8x")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.019355774, 0.06802264, -0.49143922)
+modulate = Color(6.4360003, 6.4360003, 6.4360003, 0.792)
 text = "TEST
 "
+outline_size = 10
 horizontal_alignment = 1
 
 [node name="label3" parent="." unique_id=1451315953 instance=ExtResource("2_pwn8x")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.28142488, 0.2808963, -0.49108338)
+modulate = Color(6.1901917, 5.06066, 6.4360003, 0.792)
 text = "Found Footage"
 font_size = 66
+outline_size = 10
 
 [node name="label" type="Label3D" parent="." unique_id=209440757]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.251988)
