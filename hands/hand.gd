@@ -27,6 +27,10 @@ func drop_dvd():
 	var dvd = current_dvd
 	current_dvd = null
 	
-	dvd.reparent(get_tree().current_scene, true)
+	dvd.reparent(dvd.intial_parent, true)
+	dvd.global_transform = dvd.initial_transform
+	
 	dvd.freeze = false
-	dvd.position = dvd.initial_pos
+	dvd.angular_velocity = Vector3.ZERO
+	dvd.linear_velocity = Vector3.ZERO
+	

@@ -27,6 +27,7 @@ func _ready() -> void:
 			var dvd = dvd_scene.instantiate()
 			
 			add_child(dvd)
+			dvd.intial_parent = self
 			
 			dvd.id = current_id
 			dvd.title = films[current_id]["name"]
@@ -39,7 +40,8 @@ func _ready() -> void:
 			
 			var pos = Vector3(x, y, 0.1)
 			dvd.position = pos
-			dvd.initial_pos = pos
+			dvd.initial_transform = dvd.global_transform
+			
 			
 			x += 0.2
 			

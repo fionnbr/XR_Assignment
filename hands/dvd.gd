@@ -9,7 +9,8 @@ extends XRToolsPickable
 @export var img1: String
 @export var img2: String
 
-var initial_pos: Vector3
+var initial_transform
+var intial_parent
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
