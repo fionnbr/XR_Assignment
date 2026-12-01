@@ -39,6 +39,7 @@ func _ready() -> void:
 			
 			var pos = Vector3(x, y, 0.1)
 			dvd.position = pos
+			dvd.initial_pos = pos
 			
 			x += 0.2
 			
