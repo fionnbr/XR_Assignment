@@ -35,10 +35,6 @@ script = ExtResource("13_da44y")
 actions = Array[ExtResource("11_cvdvv")]([SubResource("Resource_c8e3v")])
 metadata/_custom_type_script = "uid://cmyxeshkakwd8"
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b7nf6"]
-transparency = 1
-albedo_color = Color(1, 1, 1, 0.16078432)
-
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ieg28"]
 radius = 0.02
 height = 0.04
@@ -249,9 +245,6 @@ hand_pose_set = ExtResource("9_x7nt5")
 metadata/_custom_type_script = "uid://8qemx50ogm7m"
 
 [node name="LeftHandHumanoid2" parent="XROrigin3D/left" unique_id=1738900531 instance=ExtResource("14_180pi")]
-
-[node name="LeftHandHumanoidMesh" parent="XROrigin3D/left/LeftHandHumanoid2/LeftHandHumanoid/Skeleton3D" parent_id_path=PackedInt32Array(1738900531, 1861102283) index="0" unique_id=517773186]
-surface_material_override/0 = SubResource("StandardMaterial3D_b7nf6")
 
 [node name="XRHandModifier3D" type="XRHandModifier3D" parent="XROrigin3D/left/LeftHandHumanoid2/LeftHandHumanoid/Skeleton3D" parent_id_path=PackedInt32Array(1738900531, 1861102283) index="1" unique_id=269424477]
 

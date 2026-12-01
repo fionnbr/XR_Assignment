@@ -14,17 +14,15 @@ func _process(delta: float) -> void:
 	pass
 
 
-@export var current: XRToolsPickable = null
 
 func _on_body_entered(body: Node3D) -> void:
-	if body is XRToolsPickable:
+	if body is XRToolsPickable :
+		var hand = get_parent().get_parent().get_parent().get_parent().get_parent()
 		
-		var hand = get_parent().get_parent().get_parent()
+		if hand.current_dvd != null:
+			return 
 		
+		hand.current_dvd = body
 		body.freeze = true 
 		body.reparent(hand, true)
-		
 		body.global_position = hand.global_position
-
-func _on_body_exited(body: Node3D) -> void:
-	pass
