@@ -1,4 +1,4 @@
-extends Area3D
+extends XRToolsPickable
 
 @export var id: String
 @export var cover: String
