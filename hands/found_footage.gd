@@ -5,7 +5,7 @@ var current
 var menu = preload("res://hands/menu.tscn")
 var learn = preload("res://hands/learning.tscn")
 var quiz = preload("res://hands/quiz.tscn")
-
+var display = preload("res://hands/movie_display.tscn")
 
 @onready var content = $content
 

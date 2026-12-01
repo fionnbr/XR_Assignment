@@ -10,6 +10,7 @@
 [ext_resource type="Script" uid="uid://ox8smfnahvcm" path="res://hands/xr_camera_3d.gd" id="6_i4n1a"]
 [ext_resource type="Script" uid="uid://e0tg3ajyvad4" path="res://hands/hand.gd" id="7_2sspw"]
 [ext_resource type="PackedScene" uid="uid://daau5eux8smmy" path="res://hands/learning.tscn" id="7_osuj2"]
+[ext_resource type="PackedScene" uid="uid://cey63bjjw62av" path="res://hands/movie_display.tscn" id="8_i4n1a"]
 [ext_resource type="Script" uid="uid://muj58x3jqroj" path="res://addons/hand_pose_detector/hand_pose_detector.gd" id="8_osuj2"]
 [ext_resource type="Resource" uid="uid://ckjd0xa2a240p" path="res://addons/hand_pose_detector/poses/standard_pose_set.tres" id="9_x7nt5"]
 [ext_resource type="Script" uid="uid://8qemx50ogm7m" path="res://addons/hand_pose_detector/hand_pose_controller.gd" id="10_g5fh6"]
@@ -210,6 +211,8 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9041696, 0.19271566, -0.47
 
 [node name="learning" parent="content" unique_id=1751492100 instance=ExtResource("7_osuj2")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0018291771, 0, 0)
+
+[node name="movie_display" parent="content" unique_id=435014245 instance=ExtResource("8_i4n1a")]
 
 [node name="XROrigin3D" type="XROrigin3D" parent="." unique_id=811185315]
 

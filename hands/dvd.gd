@@ -1,5 +1,6 @@
 extends XRToolsPickable
 
+# These variables store information relevant to the movie
 @export var id: String
 @export var cover: String
 @export var title: String
@@ -9,6 +10,7 @@ extends XRToolsPickable
 @export var img1: String
 @export var img2: String
 
+# These variables store the dvds intitial placement in the shelf so it can return when dropped
 var initial_transform
 var intial_parent
 

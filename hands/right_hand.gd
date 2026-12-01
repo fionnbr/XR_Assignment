@@ -18,6 +18,8 @@ func _process(delta: float) -> void:
 func _on_body_entered(body: Node3D) -> void:
 	if body is XRToolsPickable :
 		var hand = get_parent().get_parent().get_parent().get_parent().get_parent()
+		var root = get_tree().root.get_node("root")
+		
 		
 		if hand.current_dvd != null:
 			return 
@@ -26,3 +28,5 @@ func _on_body_entered(body: Node3D) -> void:
 		body.freeze = true 
 		body.reparent(hand, true)
 		body.global_position = hand.global_position
+		
+		root.load_scene(load("res://hands/movie_display.tscn") as PackedScene) 

@@ -20,12 +20,15 @@ func _on_hand_pose_detector_pose_ended(p_name: String) -> void:
 
 
 func drop_dvd():
+	var root = get_tree().root.get_node("root")
 	
 	if current_dvd == null:
 		return
 	
 	var dvd = current_dvd
 	current_dvd = null
+	
+	root.load_scene(load("res://hands/learning.tscn") as PackedScene)  
 	
 	dvd.reparent(dvd.intial_parent, true)
 	dvd.global_transform = dvd.initial_transform
