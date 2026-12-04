@@ -26,15 +26,22 @@ func _ready() -> void:
 			
 			var x = sin(t) * radius
 			var z = cos(t) * radius
-			var brick = load("res://hands/bookcase.tscn").instantiate()
-			brick.position = Vector3(x, 0, z)
-			brick.rotation = Vector3(0, t, 0)
 			
-			var m = StandardMaterial3D.new()
-			var c = randf()
-			m.albedo_color = Color.from_hsv(c, 1, 1)
+			var show = Label3D.new()
+			#var brick = load("res://hands/bookcase.tscn").instantiate()
+			show.position = Vector3(x, 0, z)
+			
+			#show.rotation = Vector3(0, t, 0)
+			show.look_at_from_position(show.position, Vector3.ZERO, Vector3.UP)
+			show.rotate_y(PI)
+			
+			show.text = "Hi hello hi"
+			
+			#var m = StandardMaterial3D.new()
+			#var c = randf()
+			#m.albedo_color = Color.from_hsv(c, 1, 1)
 			#brick.get_node("MeshInstance3D").set_surface_override_material(0, m)
-			add_child(brick)
+			add_child(show)
 			
 	pass # Replace with function body.
 

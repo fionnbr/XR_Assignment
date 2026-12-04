@@ -29,4 +29,7 @@ func _on_body_entered(body: Node3D) -> void:
 		body.reparent(hand, true)
 		body.global_position = hand.global_position
 		
+		
+		
 		root.load_scene(load("res://hands/movie_display.tscn") as PackedScene) 
+		
