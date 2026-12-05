@@ -9,14 +9,27 @@ var video = preload("res://hands/video.tscn") as PackedScene
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	print(get_tree().current_scene.get_tree_string_pretty())
+	var left = get_parent().get_parent().get_node("XROrigin3D").get_node("left")
+	var right = get_parent().get_parent().get_node("XROrigin3D").get_node("right")
 	
-	var left = get_node("../XROrigin3D/left")
-	var right = get_node("../XROrigin3D/right")
+	if left.current_dvd != null:
+		dvd = left.current_dvd
+	elif right != null:
+		dvd = right.current_dvd
 	
-	#if left.current_dvd != null:
-	#	dvd = left.current_dvd
-	#elif right != null:
-	#	dvd = right.current_dvd
+		
+#	@export var id: String
+#@export var cover: String
+#@export var title: String
+#@export var model: String
+#@export var text1: String
+#@export var text2: String
+#@export var img1: String
+#@export var img2: String
+
+	if dvd == null:
+		return
 	
 	var theta = (PI * 2) / elements
 	var show = null
@@ -42,9 +55,9 @@ func _ready() -> void:
 				var img: Texture2D
 				
 				if i % 2 == 0:
-					img = load("res://assets/dvd/covers/eraserhead3.jpg") as Texture2D
+					img = load(dvd.img1) as Texture2D
 				else:
-					img = load("res://assets/dvd/covers/Eraserhead2.jpg") as Texture2D
+					img = load(dvd.img2) as Texture2D
 				
 				show.texture = img
 
@@ -58,7 +71,10 @@ func _ready() -> void:
 				show.look_at_from_position(show.position, Vector3.ZERO, Vector3.UP)
 				show.rotate_y(PI)
 				
-				show.text = "Hi hello hi"
+				if i % 2 == 0:
+					show.text = dvd.text1
+				else:
+					show.text = dvd.text2
 
 				add_child(show)
 				
