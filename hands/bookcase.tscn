@@ -44,6 +44,7 @@ shader_parameter/noise_scale = 0.03
 
 [node name="bookcase" type="CSGBox3D" unique_id=629653525]
 transform = Transform3D(-0.0039466955, 0, -0.9999922, 0, 1, 0, 0.9999922, 0, -0.0039466955, 0, 0, 0)
+use_collision = true
 size = Vector3(1.08, 0.8, 0.28)
 material = SubResource("ShaderMaterial_4lids")
 

@@ -18,7 +18,9 @@ var intial_parent
 func _ready() -> void:
 	pass # Replace with function body.
 
+@export var gravity = 9.8
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
+	
 	pass

@@ -25,15 +25,7 @@ func drop_dvd():
 	if current_dvd == null:
 		return
 	
-	var dvd = current_dvd
+	current_dvd.queue_free()
 	current_dvd = null
-	
 	root.load_scene(load("res://hands/learning.tscn") as PackedScene)  
-	
-	dvd.reparent(dvd.intial_parent, true)
-	dvd.global_transform = dvd.initial_transform
-	
-	dvd.freeze = false
-	dvd.angular_velocity = Vector3.ZERO
-	dvd.linear_velocity = Vector3.ZERO
 	
