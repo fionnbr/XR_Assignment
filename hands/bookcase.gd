@@ -1,0 +1,87 @@
+extends CSGBox3D
+
+
+var dvd_scene = preload("res://hands/dvd.tscn")
+
+@export var shelves = 3
+@export var bluray = 5
+
+var setup = "res://assets/setup.json"
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	var x = -0.4
+	var y = 0.25
+	
+	var parsed = get_json(setup)
+	
+	var films = parsed.get("films", [])
+	
+	var id = 1
+	
+	for row in range(shelves):
+		for col in range(bluray):
+			var current_id = str(id) 
+			
+			
+			var dvd = dvd_scene.instantiate()
+			
+			add_child(dvd)
+			dvd.intial_parent = self
+			
+			dvd.id = current_id
+			dvd.title = films[current_id]["name"]
+			dvd.cover = films[current_id]["cover"]
+			dvd.model = films[current_id]["model"]
+			dvd.text1 = films[current_id]["text1"]
+			dvd.text2 = films[current_id]["text2"]
+			dvd.img1 = films[current_id]["img1"]
+			dvd.img2 = films[current_id]["img2"]
+			
+			var pos = Vector3(x, y, 0.1)
+			dvd.position = pos
+			dvd.initial_transform = dvd.global_transform
+			
+			
+			x += 0.2
+			
+			#adapted from tank game for the colour of the cases
+			var h = ((row * bluray) + col + col) / (float)(bluray * shelves)
+			#set operation subtraction
+			#shader
+			#add one here to do the metadata for name like id 1 or smth
+			var mesh = dvd.get_node("MeshInstance3D")
+			
+			var mat = StandardMaterial3D.new()
+			mat.albedo_color = Color.from_hsv(h, 1, 1)
+			mesh.material_override = mat
+			
+			var text = dvd.get_node("spine")
+			text.text = dvd.title
+			
+			var cover = dvd.get_node("cover")
+			var img = load(dvd.cover) as Texture2D
+			cover.texture = img
+			
+			
+			id += 1
+			
+		x = -0.4
+		y -= 0.25
+	
+	pass
+
+# Called every frame. 'delta' is the elapsed time since the previous frame.
+func _process(delta: float) -> void:
+	pass
+	
+	
+func get_json(path:String) -> Dictionary:
+	var file =FileAccess.open(path, FileAccess.READ)
+	
+	var content = file.get_as_text()
+	file.close()
+	
+	var json = JSON.parse_string(content)
+	
+	return json
