@@ -1,8 +1,8 @@
 extends Node3D
 
 var dvd:XRToolsPickable = null
-@export var radius:float = 1.5
-@export var elements = 6
+@export var radius:float = 2
+@export var elements = 4
 @export var element_size = 0.1
 
 var video = preload("res://hands/video.tscn") as PackedScene
@@ -42,7 +42,7 @@ func _ready() -> void:
 			var x = sin(t) * radius
 			var z = cos(t) * radius
 			
-			if i == 1 or i == 4: 
+			if i == 1 or i == 3: 
 				show = Sprite3D.new()
 				
 				show.position = Vector3(x, 0, z)
@@ -54,7 +54,7 @@ func _ready() -> void:
 				
 				var img: Texture2D
 				
-				if i % 2 == 0:
+				if i == 1:
 					img = load(dvd.img1) as Texture2D
 				else:
 					img = load(dvd.img2) as Texture2D
@@ -64,34 +64,19 @@ func _ready() -> void:
 				add_child(show)
 			
 			
-			elif i == 2 or i == 5:
+			elif i == 0 or i == 2:
 				show = Label3D.new()
 				show.position = Vector3(x, 0, z)
 				
 				show.look_at_from_position(show.position, Vector3.ZERO, Vector3.UP)
 				show.rotate_y(PI)
 				
-				if i % 2 == 0:
+				if i == 0:
 					show.text = dvd.text1
 				else:
 					show.text = dvd.text2
 
 				add_child(show)
-				
-			elif i == 3 or i == 6:
-				show = video.instantiate()
-				
-				show.position = Vector3(x, 0, z)
-				show.look_at_from_position(show.position, Vector3.ZERO, Vector3.UP)
-				show.rotate_y(PI)
-				
-				
-				add_child(show)
-				
-				
-				var vid = load("res://assets/dvd/vid/eraserhead_vid.ogv")
-				
-				show.load(vid)
 				
 	pass # Replace with function body.
 

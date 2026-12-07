@@ -28,5 +28,5 @@ texture = SubResource("ImageTexture_24ew3")
 
 [node name="spine" type="Label3D" parent="." unique_id=3945732]
 transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0, 0.067)
-font_size = 4
-outline_size = 4
+font_size = 3
+outline_size = 3

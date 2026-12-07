@@ -32,7 +32,6 @@ func _ready() -> void:
 			dvd.id = current_id
 			dvd.title = films[current_id]["name"]
 			dvd.cover = films[current_id]["cover"]
-			dvd.model = films[current_id]["model"]
 			dvd.text1 = films[current_id]["text1"]
 			dvd.text2 = films[current_id]["text2"]
 			dvd.img1 = films[current_id]["img1"]
@@ -59,10 +58,10 @@ func _ready() -> void:
 			var text = dvd.get_node("spine")
 			text.text = dvd.title
 			
+			#applying the cover 
 			var cover = dvd.get_node("cover")
 			var img = load(dvd.cover) as Texture2D
 			cover.texture = img
-			
 			
 			id += 1
 			
