@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://dxpwuf4qh3gl2"]
+
+[ext_resource type="Script" uid="uid://dhjqo5d7yf1sb" path="res://hands/question.gd" id="1_wl8xs"]
+[ext_resource type="PackedScene" uid="uid://2i1nqhynnlm0" path="res://hands/button.tscn" id="2_1dr8d"]
+[ext_resource type="Script" uid="uid://vyl7vdbo3ir8" path="res://hands/button_quiz.gd" id="3_v1gg1"]
+
+[node name="question" type="Node3D" unique_id=966050185]
+script = ExtResource("1_wl8xs")
+
+[node name="D" parent="." unique_id=1119412009 instance=ExtResource("2_1dr8d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20666075, 0.13942042, -0.566239)
+script = ExtResource("3_v1gg1")
+metadata/button_value = "3"
+
+[node name="ans_d" type="Label3D" parent="D" unique_id=1451094306]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2888469, -0.00057742, 0)
+text = "Start Quiz"
+font_size = 10
+outline_size = 10
+
+[node name="C" parent="." unique_id=342581176 instance=ExtResource("2_1dr8d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0.139, -0.5659431)
+script = ExtResource("3_v1gg1")
+metadata/button_value = "2"
+
+[node name="ans_c" type="Label3D" parent="C" unique_id=1109868763]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2888469, -0.00057742, 0)
+text = "Start Quiz"
+font_size = 10
+outline_size = 10
+
+[node name="A" parent="." unique_id=1999840836 instance=ExtResource("2_1dr8d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0.3, -0.5659431)
+script = ExtResource("3_v1gg1")
+metadata/button_value = "0"
+
+[node name="ans_a" type="Label3D" parent="A" unique_id=1430981059]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2888469, -0.00057742, 0)
+text = "Start Quiz"
+font_size = 10
+outline_size = 10
+
+[node name="B" parent="." unique_id=2028979659 instance=ExtResource("2_1dr8d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.207, 0.3, -0.5659431)
+script = ExtResource("3_v1gg1")
+metadata/button_value = "1"
+
+[node name="ans_b" type="Label3D" parent="B" unique_id=429451656]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2888469, -0.00057742, 0)
+text = "Start Quiz"
+font_size = 10
+outline_size = 10
+
+[node name="q" type="Label3D" parent="." unique_id=957914104]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5008482, -0.5625358)
+text = "THIS IS THE QUESTION"
+font_size = 10
+outline_size = 10
