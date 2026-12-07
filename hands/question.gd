@@ -4,8 +4,7 @@ extends Node3D
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	var quiz = get_node("/root/Quiz")
-	
-	var current_q = quiz.questions[quiz.current]
+	var current_q = Quiz.shuffled[quiz.current]
 	
 	$q.text = current_q["question"]
 	
@@ -15,6 +14,7 @@ func _ready() -> void:
 	$C/ans_c.text = current_q["answers"][2]
 	$D/ans_d.text = current_q["answers"][3]
 	
+   
 	pass # Replace with function body.
 
 
@@ -25,7 +25,7 @@ func _process(delta: float) -> void:
 
 func answer(question: String):
 	var quiz = get_node("/root/Quiz")
-	var current_q = quiz.questions[quiz.current]
+	var current_q = Quiz.shuffled[quiz.current]
 	
 	if int(question) == current_q["correct"]:
 		quiz.score += 1

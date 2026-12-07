@@ -13,6 +13,8 @@ enum BType {IN_OUT, TOGGLE}
 
 @export var button_value: PackedScene
 
+
+
 signal value_changed(new_value:bool)
 
 func _ready() -> void:
@@ -24,6 +26,8 @@ func _ready() -> void:
 	$MeshInstance3D.set_surface_override_material(0, mat)	
 
 func _on_area_entered(area: Area3D) -> void:
+	var quiz = get_node("/root/Quiz")
+	
 	if not area.is_in_group("finger_tip"):
 		return
 		
@@ -43,18 +47,29 @@ func _on_area_entered(area: Area3D) -> void:
 			$MeshInstance3D.get_surface_override_material(0).albedo_color = out_color 
 	
 	
+	
+	#if not quiz.released:
+	#	return
+	
+	
+	#quiz.released = false
+	
 	var answer = get_meta("button_value")
+	
+	await area_entered
 	
 	get_parent().answer(answer)
 	
 
 
 func _on_area_exited(area: Area3D) -> void:
+	var quiz = get_node("/root/Quiz")
+	
 	if not area.is_in_group("finger_tip"):
 		return
 	if behavior == BType.IN_OUT:
 		$MeshInstance3D.get_surface_override_material(0).albedo_color = out_color	
 		state = false
 		value_changed.emit(state)
-
+	#quiz.released = true
 	pass # Replace with function body.
