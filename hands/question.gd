@@ -1,14 +1,35 @@
 extends Node3D
 
-@export var current_q = "What does Digger own in Digger?"
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	var quiz = get_node("/root/Quiz")
+	
+	var current_q = quiz.questions[quiz.current]
+	
+	$q.text = current_q["question"]
+	
+	
+	$A/ans_a.text = current_q["answers"][0]
+	$B/ans_b.text = current_q["answers"][1]
+	$C/ans_c.text = current_q["answers"][2]
+	$D/ans_d.text = current_q["answers"][3]
+	
 	pass # Replace with function body.
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	
-	$q.text = current_q
 	pass
+
+func answer(question: String):
+	var quiz = get_node("/root/Quiz")
+	var current_q = quiz.questions[quiz.current]
+	
+	if int(question) == current_q["correct"]:
+		quiz.score += 1
+	
+	quiz.next_question()	
+	pass
+ 

@@ -27,6 +27,7 @@ driver/enable_input=true
 
 XRToolsUserSettings="*uid://bqgb8i74tm0t"
 XRToolsRumbleManager="*uid://by853dk86g1qw"
+Quiz="*uid://d22nblo5mx4nh"
 
 [debug_draw_3d]
 

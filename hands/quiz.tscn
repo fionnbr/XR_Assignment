@@ -8,6 +8,8 @@ script = ExtResource("1_f6dxi")
 
 [node name="learn" parent="." unique_id=1119412009 instance=ExtResource("1_r0dpp")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2527948, 0.13942042, -0.2442959)
+behavior = null
+state = null
 metadata/button_value = "res://hands/menu.tscn"
 
 [node name="Label3D" type="Label3D" parent="learn" unique_id=1486810485]
@@ -18,7 +20,9 @@ outline_size = 10
 
 [node name="start" parent="." unique_id=1285981479 instance=ExtResource("1_r0dpp")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20666075, 0.13942042, -0.2442959)
-metadata/button_value = "res://hands/menu.tscn"
+behavior = null
+state = null
+metadata/button_value = "res://hands/question.tscn"
 
 [node name="Label3D" type="Label3D" parent="start" unique_id=1192988935]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.09290722, 0)
@@ -26,7 +30,7 @@ text = "Start Quiz"
 font_size = 10
 outline_size = 10
 
-[node name="score" type="Label3D" parent="." unique_id=1374777431]
+[node name="highscore" type="Label3D" parent="." unique_id=1374777431]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0027705133, 0.057738245, 0)
 font_size = 10
 outline_size = 10

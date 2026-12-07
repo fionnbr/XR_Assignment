@@ -12,6 +12,8 @@ script = ExtResource("2_usdwm")
 
 [node name="learn" parent="." unique_id=1119412009 instance=ExtResource("2_72wtd")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.034977674, 0.18707794, -0.27337942)
+behavior = null
+state = null
 metadata/button_value = "res://hands/menu.tscn"
 
 [node name="Label3D" type="Label3D" parent="learn" unique_id=1918570435]
