@@ -13,7 +13,7 @@ script = ExtResource("3_v1gg1")
 metadata/button_value = "3"
 
 [node name="ans_d" type="Label3D" parent="D" unique_id=1451094306]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.19269973, -0.00057742, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2888469, -0.00057742, 0)
 text = "Start Quiz"
 font_size = 10
 outline_size = 10
@@ -24,7 +24,7 @@ script = ExtResource("3_v1gg1")
 metadata/button_value = "2"
 
 [node name="ans_c" type="Label3D" parent="C" unique_id=1109868763]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.19269973, -0.00057742, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2888469, -0.00057742, 0)
 text = "Start Quiz"
 font_size = 10
 outline_size = 10
@@ -35,7 +35,7 @@ script = ExtResource("3_v1gg1")
 metadata/button_value = "0"
 
 [node name="ans_a" type="Label3D" parent="A" unique_id=1430981059]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.19269973, -0.00057742, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2888469, -0.00057742, 0)
 text = "Start Quiz"
 font_size = 10
 outline_size = 10
@@ -46,7 +46,7 @@ script = ExtResource("3_v1gg1")
 metadata/button_value = "1"
 
 [node name="ans_b" type="Label3D" parent="B" unique_id=429451656]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.19269973, -0.00057742, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2888469, -0.00057742, 0)
 text = "Start Quiz"
 font_size = 10
 outline_size = 10

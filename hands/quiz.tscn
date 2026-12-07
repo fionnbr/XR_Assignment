@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://d22nblo5mx4nh" path="res://hands/quiz.gd" id="1_f6dxi"]
 [ext_resource type="PackedScene" uid="uid://2i1nqhynnlm0" path="res://hands/button.tscn" id="1_r0dpp"]
+[ext_resource type="Script" uid="uid://bsi6dy4d5b2hy" path="res://hands/highscore.gd" id="3_r2saa"]
 
 [node name="quiz" type="Node3D" unique_id=1616884629]
 script = ExtResource("1_f6dxi")
@@ -27,6 +28,7 @@ font_size = 10
 outline_size = 10
 
 [node name="highscore" type="Label3D" parent="." unique_id=1374777431]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0027705133, 0.057738245, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.032563657, 0.057738245, -0.26017514)
 font_size = 10
 outline_size = 10
+script = ExtResource("3_r2saa")

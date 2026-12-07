@@ -28,7 +28,7 @@ func answer(question: String):
 	var current_q = Quiz.shuffled[quiz.current]
 	
 	if int(question) == current_q["correct"]:
-		quiz.score += 1
+		Quiz.score += 1
 	
 	quiz.next_question()	
 	pass

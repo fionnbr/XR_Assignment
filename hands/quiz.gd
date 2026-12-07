@@ -1,6 +1,6 @@
 extends Node3D
 
-@export var record = null
+@export var record = -1
 @export var max = 10
 @export var current = 0
 @export var score = 0
@@ -9,78 +9,78 @@ var released = true
 
 var questions = [
 	{
-		"question" : "What is Diggers job?",
-		"answers" : ["oil tycoon", "digger", "politician", "miner"],
+		"question" : "What is Digger Rockwell's job in the film Digger?",
+		"answers" : ["Oil Tycoon", "Digger", "Politician", "Miner"],
+		"correct" : 0
+	},
+	{
+		"question" : "What creature does The Thing start as?",
+		"answers" : ["Panda", "Sheep", "Dog", "Cow"],
+		"correct" : 2
+	},
+	{
+		"question" : "How many members in The Fellowship of The Ring",
+		"answers" : ["7", "11", "4", "9"],
+		"correct" : 3
+	},
+	{
+		"question" : "What does a Blade Runner do?",
+		"answers" : ["Run Marathons", "Fence", "Hunt Replicants", "Drive Cars"],
+		"correct" : 2
+	},
+	{
+		"question" : "The name of the painting stolen in the Grand Budapest Hotel?",
+		"answers" : ["Boy With Apple", "Mona Lisa", "Girl With Pearl", "Child with Spoon"],
+		"correct" : 0
+	},
+	{
+		"question" : "What weapon does the main character use in Kill Bill?",
+		"answers" : ["Pen", "Katana", "Axe", "Scythe"],
 		"correct" : 1
 	},
 	{
-		"question" : "What is Diggers job? 2",
-		"answers" : ["oil tycoon", "digger", "politician", "miner"],
+		"question" : "Who plays the lead in Alien?",
+		"answers" : ["Shelly Duval", "Sigourney Weaver", "Tilda Swinton", "Zendaya"],
 		"correct" : 1
 	},
 	{
-		"question" : "What is Diggers job?",
-		"answers" : ["oil tycoon", "digger", "politician", "miner"],
+		"question" : "Who is the director of the Mad Max Franchise?",
+		"answers" : ["Steven Spielberg", "Ben Stiller", "Martin Scorsesse", "George Miller"],
+		"correct" : 3
+	},
+	{
+		"question" : "What causes the protagonist stress in Eraserhead?",
+		"answers" : ["Job", "Baby", "Cost of Living", "The Weather"],
 		"correct" : 1
 	},
 	{
-		"question" : "What is Diggers job?",
-		"answers" : ["oil tycoon", "digger", "politician", "miner"],
-		"correct" : 1
+		"question" : "What is the name of the protagonist in Akira?",
+		"answers" : ["John", "Kanaeda", "Tetsuo", "Akira"],
+		"correct" : 2
 	},
 	{
-		"question" : "What is Diggers job?",
-		"answers" : ["oil tycoon", "digger", "politician", "miner"],
-		"correct" : 1
+		"question" : "Blade is half human and half what?",
+		"answers" : ["Vampire", "Zombie", "Ghoul", "Wolf"],
+		"correct" : 0
 	},
 	{
-		"question" : "What is Diggers job?",
-		"answers" : ["oil tycoon", "digger", "politician", "miner"],
-		"correct" : 1
+		"question" : "What is the artist of this film well known for?",
+		"answers" : ["Final Fantasy", "GTA", "Mario", "Minecraft"],
+		"correct" : 0
 	},
 	{
-		"question" : "What is Diggers job?",
-		"answers" : ["oil tycoon", "digger", "politician", "miner"],
-		"correct" : 1
+		"question" : "Who plays the mentor of Will in Good Will Hunting?",
+		"answers" : ["Al Pacino", "Willem Dafoe", "Robin Williams", "Stellen Skarsgard"],
+		"correct" : 2
 	},
 	{
-		"question" : "What is Diggers job?",
-		"answers" : ["oil tycoon", "digger", "politician", "miner"],
-		"correct" : 1
+		"question" : "Where does Trainspotting take place?",
+		"answers" : ["Scotland", "Wales", "England", "Isle of Man"],
+		"correct" : 0
 	},
 	{
-		"question" : "What is Diggers job? 9",
-		"answers" : ["oil tycoon", "digger", "politician", "miner"],
-		"correct" : 1
-	},
-	{
-		"question" : "What is Diggers job? 10!!!!",
-		"answers" : ["oil tycoon", "digger", "politician", "miner"],
-		"correct" : 1
-	},
-	{
-		"question" : "What is Diggers job? 11!!!!",
-		"answers" : ["oil tycoon", "digger", "politician", "miner"],
-		"correct" : 1
-	},
-	{
-		"question" : "What is Diggers job? 12!!!!",
-		"answers" : ["oil tycoon", "digger", "politician", "miner"],
-		"correct" : 1
-	},
-	{
-		"question" : "What is Diggers job? 13!!!!",
-		"answers" : ["oil tycoon", "digger", "politician", "miner"],
-		"correct" : 1
-	},
-	{
-		"question" : "What is Diggers job? 14!!!!",
-		"answers" : ["oil tycoon", "digger", "politician", "miner"],
-		"correct" : 1
-	},
-	{
-		"question" : "What is Diggers job? 15!!!!",
-		"answers" : ["oil tycoon", "digger", "politician", "miner"],
+		"question" : "Who is the Bad in the Good, The Bad and the Ugly?",
+		"answers" : ["Clint Eastwood", "Lee Van Cleef", "Eli Wallach", "Arthur Morgan"],
 		"correct" : 1
 	},
 ]
@@ -94,10 +94,6 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	if record != null:
-		$highscore.text = "Your best attempt: " + record + "/10"	
-	#else:
-	#	$highscore.text = "Try to get 10/10 answers correct!"
 	pass
 
 func start_quiz(path: String):
@@ -125,7 +121,9 @@ func next_question():
 	if current < max:
 		get_tree().root.get_node("root").load_scene(next)
 	else:
-		#reset the current question counter and the shuffled set before ending
-		current = 0
-		shuffled = []
+		
+		#updates the highscore
+		if Quiz.score > Quiz.record:
+			Quiz.record = Quiz.score
+			
 		get_tree().root.get_node("root").load_scene(end)
