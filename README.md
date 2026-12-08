@@ -43,15 +43,15 @@ This app is controlled using hand tracking adapted from the Godó Hands project 
 | MyClass2.cs | From [reference]() |
 
 # References
-* [XR26 Repo](https://github.com/skooter500/xr26) (Tank Game in particular)
-* [Godó Hands] (https://github.com/skooter500/hands)
-* [Source on how Multi Choice Quizzes help in retaining information] (https://researchschool.org.uk/durrington/news/how-effective-is-multiple-choice-quizzing-a-very-effective-b-effective-c-ineffective)
-* [Wikipedia] (https://www.wikipedia.org/)
-* [Wood Shader I used for Bookshelf] (https://godotshaders.com/shader/procedural-grain-wood-shader/)
-* [App Icon] (https://www.svgrepo.com/svg/522195/movie-recorder)
-* [The Bookshelf in my room I took inspriation from] (https://www.ikea.com/ie/en/p/billy-bookcase-oak-effect-90477385/#content)
-* [Godot Tutorial] (https://www.youtube.com/@Brackeys)
-* [Claude] (https://claude.ai/login) Prompt: "Could you add a newline \n after every 10th word in the text1 and text2 keys of each element of this JSON array?" Used Claude to format my text strings properly because they were very long and there was about 30 of them.
+* [XR26 Repo](https://github.com/skooter500/xr26) - Tank Game in particular
+* [Godó Hands](https://github.com/skooter500/hands)
+* [Source on how Multi Choice Quizzes help in retaining information](https://researchschool.org.uk/durrington/news/how-effective-is-multiple-choice-quizzing-a-very-effective-b-effective-c-ineffective)
+* [Wikipedia](https://www.wikipedia.org/)
+* [Wood Shader I used for Bookshelf](https://godotshaders.com/shader/procedural-grain-wood-shader/)
+* [App Icon](https://www.svgrepo.com/svg/522195/movie-recorder)
+* [The Bookshelf in my room I took inspriation from](https://www.ikea.com/ie/en/p/billy-bookcase-oak-effect-90477385/#content)
+* [Godot Tutorial](https://www.youtube.com/@Brackeys)
+* [Claude](https://claude.ai/login) Prompt: "Could you add a newline \n after every 10th word in the text1 and text2 keys of each element of this JSON array?" Used Claude to format my text strings properly because they were very long and there was about 30 of them.
 
 # What I am most proud of in the assignment
 I'm really proud of how the learning mode of my XR game turned out. The idea of information about a dvd popping up all around a user when they pick one up came into my head when we were discussing the project in class and were shown some examples of projects from past years. I'm a big fan of films and I have a bit of a physical media collection, I think I've made a fun XR replica of that experience. I love the model of the bookshelf I made myself using CSGBoxes. I'm proud that I was able to get a version of it completed in the span of this semester. One regret I have is that I wasn't able to incorporate video clips in with the text and images. I ran into issues with github upload limits for downloaded videos and an extension I found for youtube links, so I had to drop it to focus on getting the project functional in time. If I were to return to the project in the future, which I probably will, I had a lot of fun, thats something I would address. I'd also think theres a possibility to expand the project into displaying info of real dvds in XR, using computer vision to read the titles.
