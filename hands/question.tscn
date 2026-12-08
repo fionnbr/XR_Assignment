@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://dxpwuf4qh3gl2"]
+[gd_scene format=3 uid="uid://diwjl0hfuy8jx"]
 
 [ext_resource type="Script" uid="uid://dhjqo5d7yf1sb" path="res://hands/question.gd" id="1_wl8xs"]
 [ext_resource type="PackedScene" uid="uid://2i1nqhynnlm0" path="res://hands/button.tscn" id="2_1dr8d"]
@@ -6,6 +6,9 @@
 
 [node name="question" type="Node3D" unique_id=966050185]
 script = ExtResource("1_wl8xs")
+
+[node name="num" type="Label3D" parent="." unique_id=289272431]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.79287624, -0.50152594)
 
 [node name="D" parent="." unique_id=1119412009 instance=ExtResource("2_1dr8d")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20666075, 0.13942042, -0.566239)
