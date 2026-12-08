@@ -27,7 +27,8 @@ func _on_body_entered(body: Node3D) -> void:
 		hand.current_dvd = body
 		body.freeze = true 
 		body.reparent(hand, true)
-		body.global_position = hand.global_position
+		body.global_position = hand.global_position + hand.global_transform.basis.z * 0.1
+		
 		
 		
 		
