@@ -1,8 +1,8 @@
-[gd_scene format=3 uid="uid://diwjl0hfuy8jx"]
+[gd_scene format=3 uid="uid://dxpwuf4qh3gl2"]
 
-[ext_resource type="Script" path="res://hands/question.gd" id="1_wl8xs"]
+[ext_resource type="Script" uid="uid://dhjqo5d7yf1sb" path="res://hands/question.gd" id="1_wl8xs"]
 [ext_resource type="PackedScene" uid="uid://2i1nqhynnlm0" path="res://hands/button.tscn" id="2_1dr8d"]
-[ext_resource type="Script" path="res://hands/button_quiz.gd" id="3_v1gg1"]
+[ext_resource type="Script" uid="uid://vyl7vdbo3ir8" path="res://hands/button_quiz.gd" id="3_v1gg1"]
 
 [node name="question" type="Node3D" unique_id=966050185]
 script = ExtResource("1_wl8xs")

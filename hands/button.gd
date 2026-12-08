@@ -41,13 +41,18 @@ func _on_area_entered(area: Area3D) -> void:
 			value_changed.emit(state)
 
 			$MeshInstance3D.get_surface_override_material(0).albedo_color = out_color 
+	
+	
 	var path = get_meta("button_value")
 	
-	var new_scene = load(path) as PackedScene
+	if path != "res://hands/question.tscn":
+		var new_scene = load(path) as PackedScene
+		
+		get_tree().root.get_node("root").load_scene(new_scene)
 	
-	get_tree().root.get_node("root").load_scene(new_scene)
+	else:
+		get_parent().start_quiz(path)
 	
-	pass # Replace with function body.
 
 
 func _on_area_exited(area: Area3D) -> void:

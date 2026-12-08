@@ -9,7 +9,7 @@ var video = preload("res://hands/video.tscn") as PackedScene
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	print(get_tree().current_scene.get_tree_string_pretty())
+	#print(get_tree().current_scene.get_tree_string_pretty())
 	var left = get_parent().get_parent().get_node("XROrigin3D").get_node("left")
 	var right = get_parent().get_parent().get_node("XROrigin3D").get_node("right")
 	
