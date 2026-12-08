@@ -32,7 +32,6 @@ func _ready() -> void:
 			dvd.id = current_id
 			dvd.title = films[current_id]["name"]
 			dvd.cover = films[current_id]["cover"]
-			dvd.model = films[current_id]["model"]
 			dvd.text1 = films[current_id]["text1"]
 			dvd.text2 = films[current_id]["text2"]
 			dvd.img1 = films[current_id]["img1"]
@@ -58,10 +57,23 @@ func _ready() -> void:
 			
 			var text = dvd.get_node("spine")
 			text.text = dvd.title
+			#hack for the good the bad and the ugly, long title
+			if id == 15:
+				text.font_size = 2
 			
+			#applying the cover 
 			var cover = dvd.get_node("cover")
 			var img = load(dvd.cover) as Texture2D
 			cover.texture = img
+			
+			#gets the height and width of the front face of the dvd
+			var box := mesh.mesh as BoxMesh
+			var face_w := box.size.z * mesh.scale.z as float
+			var face_h := box.size.y * mesh.scale.y as float
+			
+			# shrinks the size of the cover until it can fit inside of the face of the dvd
+			while img.get_width() * cover.pixel_size > face_w or img.get_height() * cover.pixel_size > face_h:
+				cover.pixel_size /= 2.0
 			
 			
 			id += 1

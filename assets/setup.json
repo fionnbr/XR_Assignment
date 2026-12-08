@@ -1,169 +1,124 @@
 {
-	"films" : {
-		"1" : {
-			"name" : "Eraserhead",
-			"cover": "res://assets/dvd/covers/eraserhead1.jpg",
-			"clip" : "https://www.youtube.com/watch?v=7GrFfkNvMU4",
-			"song" : "https://www.youtube.com/watch?v=VIdONLv3qJw",
-			"model" : "",
-			"text1" : "Per Wikipedia: Eraserhead is a 1977 American horror film[c] written, directed, produced, and edited by David Lynch in his feature-length directorial debut. Lynch also created its score and sound design, which included pieces by a variety of other musicians. Shot in black and white and surrealist style, the independent film was Lynch's first feature-length effort following several short films. Starring Jack Nance, Charlotte Stewart, Jeanne Bates, Judith Anna Roberts, Laurel Near, and Jack Fisk, it tells the story of a man (Nance) who is left to care for his grossly deformed child in a desolate industrial landscape.",
-			"text2" : "hi again",
-			"img1" : "res://assets/dvd/covers/Eraserhead2.jpg",
-			"img2" : "res://assets/dvd/covers/eraserhead3.jpg"
-		},
-		"2" : {
-			"name" : "",
-			"cover": "",
-			"clip" : "",
-			"song" : "",
-			"model" : "",
-			"text1" : "hi",
-			"text2" : "hi again",
-			"img1" : "",
-			"img2" : ""
-		},
-		"3" : {
-			"name" : "",
-			"cover": "",
-			"clip" : "",
-			"song" : "",
-			"model" : "",
-			"text1" : "hi",
-			"text2" : "hi again",
-			"img1" : "",
-			"img2" : ""
-		},
-		"4" : {
-			"name" : "",
-			"cover": "",
-			"clip" : "",
-			"song" : "",
-			"model" : "",
-			"text1" : "hi",
-			"text2" : "hi again",
-			"img1" : "",
-			"img2" : ""
-		},
-		"5" : {
-			"name" : "",
-			"cover": "",
-			"clip" : "",
-			"song" : "",
-			"model" : "",
-			"text1" : "hi",
-			"text2" : "hi again",
-			"img1" : "",
-			"img2" : ""
-		},
-		"6" : {
-			"name" : "",
-			"cover": "",
-			"clip" : "",
-			"song" : "",
-			"model" : "",
-			"text1" : "hi",
-			"text2" : "hi again",
-			"img1" : "",
-			"img2" : ""
-		},
-		"7" : {
-			"name" : "",
-			"cover": "",
-			"clip" : "",
-			"song" : "",
-			"model" : "",
-			"text1" : "hi",
-			"text2" : "hi again",
-			"img1" : "",
-			"img2" : ""
-		},
-		"8" : {
-			"name" : "",
-			"cover": "",
-			"clip" : "",
-			"song" : "",
-			"model" : "",
-			"text1" : "hi",
-			"text2" : "hi again",
-			"img1" : "",
-			"img2" : ""
-		},
-		"9" : {
-			"name" : "",
-			"cover": "",
-			"clip" : "",
-			"song" : "",
-			"model" : "",
-			"text1" : "hi",
-			"text2" : "hi again",
-			"img1" : "",
-			"img2" : ""
-		},
-		"10" : {
-			"name" : "",
-			"cover": "",
-			"clip" : "",
-			"song" : "",
-			"model" : "",
-			"text1" : "hi",
-			"text2" : "hi again",
-			"img1" : "",
-			"img2" : ""
-		},
-		"11" : {
-			"name" : "",
-			"cover": "",
-			"clip" : "",
-			"song" : "",
-			"model" : "",
-			"text1" : "hi",
-			"text2" : "hi again",
-			"img1" : "",
-			"img2" : ""
-		},
-		"12" : {
-			"name" : "",
-			"cover": "",
-			"clip" : "",
-			"song" : "",
-			"model" : "",
-			"text1" : "hi",
-			"text2" : "hi again",
-			"img1" : "",
-			"img2" : ""
-		},
-		"13" : {
-			"name" : "",
-			"cover": "",
-			"clip" : "",
-			"song" : "",
-			"model" : "",
-			"text1" : "hi",
-			"text2" : "hi again",
-			"img1" : "",
-			"img2" : ""
-		},
-		"14" : {
-			"name" : "",
-			"cover": "",
-			"clip" : "",
-			"song" : "",
-			"model" : "",
-			"text1" : "hi",
-			"text2" : "hi again",
-			"img1" : "",
-			"img2" : ""
-		},
-		"15" : {
-			"name" : "",
-			"cover": "",
-			"clip" : "",
-			"song" : "",
-			"model" : "",
-			"text1" : "hi",
-			"text2" : "hi again",
-			"img1" : "",
-			"img2" : ""
-		},
+  "films": {
+	"1": {
+	  "name": "Eraserhead",
+	  "cover": "res://assets/dvd/covers/eraserhead1.jpg",
+	  "text1": "Per Wikipedia: Eraserhead is a 1977 American horror film written,\ndirected, produced, and edited by David Lynch in his feature-length\ndirectorial debut. Lynch also created its score and sound design,\nwhich included pieces by a variety of other musicians. Shot\nin black and white and surrealist style, the independent film\nwas Lynch's first feature-length effort following several short films. Starring\nJack Nance, Charlotte Stewart, Jeanne Bates, Judith Anna Roberts, Laurel\nNear, and Jack Fisk, it tells the story of a\nman (Nance) who is left to care for his grossly\ndeformed child in a desolate industrial landscape.",
+	  "text2": "The couple moves into Henry's one-room apartment and begins caring\nfor the child, a swaddled bundle with an inhuman face\nthat resembles the spermatozoon creature seen earlier. The infant refuses\nall food and cries incessantly and intolerably. The sound drives\nMary hysterical, and she leaves Henry and the child. Henry\nattempts to care for the child, and he learns that\nit struggles to breathe and has developed painful sores on\nits skin.",
+	  "img1": "res://assets/dvd/covers/eraserhead2.jpg",
+	  "img2": "res://assets/dvd/covers/eraserhead3.jpg"
+	},
+	"2": {
+	  "name": "Digger",
+	  "cover": "res://assets/dvd/covers/digger1.jpg",
+	  "text1": "Per Wikipedia: Digger is a 2026 American satirical black comedy\nfilm co-written, directed, and co-produced by Alejandro González Iñárritu. Tom\nCruise, who also produced the film, stars in the role\nof Digger Rockwell, an aging oil magnate whose drilling sets\noff an ecological disaster. The supporting cast includes Riz Ahmed,\nJohn Goodman, Sandra Hüller, Michael Stuhlbarg, Robert John Burke, Emma\nD'Arcy, Burn Gorman, Sophie Wilde, and Jesse Plemons.",
+	  "text2": "Aging oil magnate Digger Rockwell colludes with U.S. President Compson\nto allow Digger's company, Rockwell United, to extract oil in\nAlaska and Greenland. Despite repeated warnings about methane beneath the\nGreenland field, Digger proceeds with extraction operations. Soon after, he\nlearns that the unexpected explosion of one such pocket has\ndislodged a massive ice shelf and sent it toward Europe.",
+	  "img1": "res://assets/dvd/covers/digger2.jpg",
+	  "img2": "res://assets/dvd/covers/digger3.jpg"
+	},
+	"3": {
+	  "name": "The Thing",
+	  "cover": "res://assets/dvd/covers/thing1.jpg",
+	  "text1": "Per Wikipedia: The Thing is a 1982 American science fiction\nhorror film directed by John Carpenter from a screenplay by\nBill Lancaster. Based on the 1938 John W. Campbell Jr.\nnovella Who Goes There?, it tells the story of a\ngroup of American researchers in Antarctica who encounter the eponymous\nThing, an extraterrestrial life-form that assimilates, then imitates, other organisms.\nThe group is overcome by paranoia and conflict as they\nlearn that they can no longer trust each other and\nthat any of them could be the Thing.",
+	  "text2": "After it is allowed to roam around the outpost all\nday, Clark kennels the sled dog, and it soon metamorphoses\nand absorbs several of the station dogs. This disturbance alerts\nthe team, and Childs uses a flamethrower to incinerate the\ncreature.",
+	  "img1": "res://assets/dvd/covers/thing2.jpg",
+	  "img2": "res://assets/dvd/covers/thing3.jpg"
+	},
+	"4": {
+	  "name": "LOTR",
+	  "cover": "res://assets/dvd/covers/lotr1.jpg",
+	  "text1": "Per Wikipedia: The Lord of the Rings is a trilogy\nof epic fantasy films directed by Peter Jackson. The films\nare based on the novel by J. R. R. Tolkien,\ndrawing their titles and most of their plots from its\nthree volumes: The Fellowship of the Ring (2001), The Two\nTowers (2002), and The Return of the King (2003). Produced\nand distributed by New Line Cinema with the co-production of\nJackson's WingNut Films, the films feature an ensemble cast.",
+	  "text2": "Set in the fictional world of Middle-earth, the films follow\nthe hobbit Frodo Baggins as he and the Company of\nthe Ring set out to destroy the One Ring, an\nartifact of great magical power, and defeat its maker, the\nDark Lord Sauron. The Company eventually separates, and Frodo continues\nthe quest with his loyal valet Sam and the treacherous\nGollum. Meanwhile, Aragorn, heir in exile to the throne of\nGondor, along with the human Boromir, elf Legolas, the dwarf\nGimli, other hobbits Merry and Pippin, and the wizard Gandalf,\nunite to rally the Free Peoples of Middle-earth against the\nforces of Sauron.",
+	  "img1": "res://assets/dvd/covers/lotr2.jpg",
+	  "img2": "res://assets/dvd/covers/lotr3.jpg"
+	},
+	"5": {
+	  "name": "Blade Runner",
+	  "cover": "res://assets/dvd/covers/br1.jpg",
+	  "text1": "Per Wikipedia: Blade Runner is a 1982 science fiction film\ndirected by Ridley Scott from a screenplay by Hampton Fancher\nand David Peoples. Starring Harrison Ford, Rutger Hauer, Sean Young,\nand Edward James Olmos, it is an adaptation of the\n1968 novel Do Androids Dream of Electric Sheep? by Philip\nK. Dick. The film is set in a dystopian future\nLos Angeles of 2019, in which synthetic humans known as\nreplicants are bio-engineered by the powerful Tyrell Corporation to work\non space colonies. When a fugitive group of advanced replicants\nled by Roy Batty (Hauer) escapes back to Earth, former\ncop Rick Deckard (Ford) is recalled to hunt them down.",
+	  "text2": "In 2019 L.A., former police officer Rick Deckard is detained\nby Officer Gaff, who likes to make origami figures, and\nis brought to his former supervisor, Bryant. Deckard, whose job\nas a blade runner was to track down bioengineered humanoids\nknown as replicants and terminally retire them, is informed that\nfour replicants are on Earth illegally. Deckard begins to leave,\nbut Bryant makes veiled threats, and Deckard stays.",
+	  "img1": "res://assets/dvd/covers/br2.jpg",
+	  "img2": "res://assets/dvd/covers/br3.jpg"
+	},
+	"6": {
+	  "name": "Grand Nudapest Hotel",
+	  "cover": "res://assets/dvd/covers/hotel1.jpg",
+	  "text1": "Per Wikipedia: The Grand Budapest Hotel is a 2014 comedy-drama\nfilm written and directed by Wes Anderson. The film's seventeen-actor\nensemble cast is led by Ralph Fiennes as Monsieur Gustave\nH., famed concierge of a twentieth-century mountainside resort in the\nfictional country of Zubrowka.",
+	  "text2": "In 1932, Zero flees his war-torn homeland to work as\na lobby boy for Monsieur Gustave H., the concierge at\nthe Grand Budapest. Gustave is a ladykiller who romances wealthy\nguests at the hotel, including the dowager Madame D., with\nwhom he has had a long affair. Shortly after her\nlast visit, Madame D. mysteriously dies. Gustave and Zero visit\nher estate to pay their respects. There, her attorney, Deputy\nKovacs, announces that she has bequeathed the famous Renaissance painting\nBoy with Apple to Gustave (much to the chagrin of\nher son, Dmitri). Gustave and Zero abscond with the painting,\nhiding it in a safe in the Grand Budapest.",
+	  "img1": "res://assets/dvd/covers/hotel2.jpg",
+	  "img2": "res://assets/dvd/covers/hotel3.jpg"
+	},
+	"7": {
+	  "name": "Kill Bill",
+	  "cover": "res://assets/dvd/covers/kb1.jpg",
+	  "text1": "Per Wikipedia: Kill Bill: Volume 1 is a 2003 American\nmartial arts film written and directed by Quentin Tarantino. It\nstars Uma Thurman as the Bride, a mercenary who swears\nrevenge on a group of assassins (Lucy Liu, Daryl Hannah,\nVivica A. Fox and Michael Madsen) and their leader, Bill\n(David Carradine), after they try to kill her and her\nunborn child. Her mission takes her to Tokyo, where she\nbattles the yakuza.",
+	  "text2": "The Bride goes to Okinawa to obtain a sword from\nthe legendary swordsmith Hattori Hanzō, who has sworn never to\nforge a sword again. After learning that her target is\nBill, his former student, he crafts his finest sword for\nher. The Bride travels to Tokyo to find another Deadly\nViper, O-Ren Ishii, now the leader of the Tokyo yakuza.\nAfter witnessing the yakuza murder her parents when she was\na child, O-Ren took vengeance on the yakuza boss and\nultimately, replaced him after training as an elite assassin.",
+	  "img1": "res://assets/dvd/covers/kb2.jpg",
+	  "img2": "res://assets/dvd/covers/kb3.jpg"
+	},
+	"8": {
+	  "name": "Alien",
+	  "cover": "res://assets/dvd/covers/alien1.jpg",
+	  "text1": "Per Wikipedia: The commercial space tug Nostromo is returning to\nEarth with a seven-member crew in stasis: captain Dallas, executive\nofficer Kane, warrant officer Ripley, navigator Lambert, science officer Ash,\nand engineers Parker and Brett, along with the ship's cat,\nJones. The ship's computer, Mother, detects a transmission from a\nnearby exomoon and wakes the crew. Following company policy to\ninvestigate transmissions indicating intelligent life, they leave their payload in\norbit and land on the surface, but the ship is\ndamaged. Dallas, Kane, and Lambert discover that the transmission comes\nfrom a derelict alien vessel.",
+	  "text2": "Alien is a 1979 science fiction horror film directed by\nRidley Scott and written by Dan O'Bannon, based on a\nstory by O'Bannon and Ronald Shusett. It follows a commercial\nstarship crew who investigate a derelict space vessel and are\nhunted by a deadly extraterrestrial creature. The film stars Tom\nSkerritt, Sigourney Weaver, Veronica Cartwright, Harry Dean Stanton, John Hurt,\nIan Holm, and Yaphet Kotto.",
+	  "img1": "res://assets/dvd/covers/alien2.jpg",
+	  "img2": "res://assets/dvd/covers/alien3.jpg"
+	},
+	"9": {
+	  "name": "Fury Road",
+	  "cover": "res://assets/dvd/covers/max1.jpg",
+	  "text1": "Per Wikipedia: Mad Max: Fury Road is a 2015 Australian\naction film co-written, co-produced and directed by George Miller, who\ncollaborated with Brendan McCarthy and Nico Lathouris on the screenplay.\nThe fourth instalment in the Mad Max franchise, it was\nproduced by Village Roadshow Pictures and Kennedy Miller Mitchell, and\ndistributed by Roadshow Entertainment in Australia and by Warner Bros.\nPictures internationally.",
+	  "text2": "Max Rockatansky is captured by hydraulic despot cult leader Immortan\nJoe's War Boys and taken to his fortress called the\nCitadel. Max, a universal donor, is forced to transfuse his\nblood to Nux, a sick War Boy.",
+	  "img1": "res://assets/dvd/covers/max2.jpg",
+	  "img2": "res://assets/dvd/covers/max3.jpg"
+	},
+	"10": {
+	  "name": "Akira",
+	  "cover": "res://assets/dvd/covers/akira1.jpg",
+	  "text1": "Per Wikipedia: Akira (Japanese: アキラ, pronounced [aꜜkiɾa]) is a 1988\nJapanese animated cyberpunk action thriller film directed by Katsuhiro Otomo,\nproduced by Ryōhei Suzuki and Shunzō Katō, and written by\nOtomo and Izo Hashimoto, based on Otomo's 1982 manga Akira.\nSet in a dystopian 2019, it follows Shōtarō Kaneda, the\nleader of a biker gang whose childhood friend, Tetsuo Shima,\nacquires powerful telekinetic abilities after colliding with a child esper\nin a motorcycle accident, eventually threatening an entire military complex\nin the sprawling futuristic metropolis of Neo-Tokyo.",
+	  "text2": "In 2019, following a world war triggered by the sudden\ndestruction of Tokyo on July 16, 1988, Neo-Tokyo is plagued\nby corruption, anti-government protests, terrorism, and gang violence. During a\nviolent rally, the hot-headed Shōtarō Kaneda leads his vigilante bōsōzoku\ngang, the Capsules, against the rival Clown gang. Kaneda's best\nfriend, Tetsuo Shima, inadvertently crashes his motorcycle into Takashi, an\nesper who escaped from a government laboratory with the aid\nof a resistance organization.",
+	  "img1": "res://assets/dvd/covers/akira2.jpg",
+	  "img2": "res://assets/dvd/covers/akira3.jpg"
+	},
+	"11": {
+	  "name": "Blade",
+	  "cover": "res://assets/dvd/covers/blade1.jpg",
+	  "text1": "Per Wikipedia: Blade is a 1998 American superhero film based\non the Marvel Comics character. The first in the Blade\nfilm series, it was directed by Stephen Norrington and written\nby David S. Goyer. Wesley Snipes stars as Blade, a\nhuman with vampire strengths but not their weaknesses, who battles\nother vampires. The supporting cast includes Stephen Dorff, Kris Kristofferson\nand N'Bushe Wright.",
+	  "text2": "In 1967, a pregnant woman is attacked by a vampire,\ncausing her to go into premature labor. Doctors can save\nher baby, but the woman dies. Thirty years later, the\nchild has become the vampire hunter Blade, who is known\nas the Daywalker, a human-vampire hybrid that possesses the supernatural\nabilities of the vampires without any of their weaknesses, except\nfor the requirement to consume human blood.",
+	  "img1": "res://assets/dvd/covers/blade2.jpg",
+	  "img2": "res://assets/dvd/covers/blade3.jpg"
+	},
+	"12": {
+	  "name": "Angel's Egg",
+	  "cover": "res://assets/dvd/covers/egg1.jpg",
+	  "text1": "Per Wikipedia: Angel's Egg (Japanese: 天使のたまご, Hepburn: Tenshi no Tamago)\nis a Japanese animated experimental post-apocalyptic science fantasy OVA film\nwritten and directed by Mamoru Oshii. Released by Tokuma Shoten\non 15 December 1985, the film was a collaboration between\nartist Yoshitaka Amano and Oshii.",
+	  "text2": "The setting of the film takes place in a primordial\nland, filled with trees, strange technology, a giant, mechanical eye,\nvarious ruins of buildings, and two nameless characters. One of\nthese is a young girl who scavenges a desolate city\nwhile protecting a large egg, which she believes will hatch\ninto an angel. The other is a young man who\ndisembarks from a tank, carrying a large cross-shaped weapon.",
+	  "img1": "res://assets/dvd/covers/egg2.jpg",
+	  "img2": "res://assets/dvd/covers/egg3.jpg"
+	},
+	"13": {
+	  "name": "Good Will Hunting",
+	  "cover": "res://assets/dvd/covers/will1.jpg",
+	  "text1": "Per Wikipedia: Good Will Hunting is a 1997 American drama\nfilm directed by Gus Van Sant and written by Ben\nAffleck and Matt Damon. It stars Damon, Affleck, Robin Williams,\nStellan Skarsgård, and Minnie Driver, with Casey Affleck and Cole\nHauser in supporting roles.",
+	  "text2": "After being paroled, self-taught polymath Will Hunting, a rebellious 20-year-old\nman from South Boston, works as a janitor at the\nMassachusetts Institute of Technology (MIT) and spends his free time\ndrinking with his friends Chuckie, Billy and Morgan. At work,\nhe anonymously solves a complex mathematical problem posted on a\nblackboard by Professor Gerald Lambeau as a challenge for his\ngraduate students. Later, Will and his friends start a fight\nwith a gang that includes one of Will's childhood bullies.\nWhen police intervene, Will is charged with assaulting an officer.\nLambeau posts a more difficult problem to test the mysterious\nstranger and later catches Will writing the solution. Mistaking Will\nfor a vandal, Lambeau chases him off but quickly realizes\nthat he was solving the problem.",
+	  "img1": "res://assets/dvd/covers/will2.jpg",
+	  "img2": "res://assets/dvd/covers/will3.jpg"
+	},
+	"14": {
+	  "name": "Trainspotting",
+	  "cover": "res://assets/dvd/covers/train1.jpg",
+	  "text1": "Per Wikipedia: Trainspotting is a 1996 British independent black comedy\ndrama film directed by Danny Boyle, with Ewan McGregor, Ewen\nBremner, Jonny Lee Miller, Kevin McKidd, Robert Carlyle and Kelly\nMacdonald in her film debut. It is written in English\nand Scots. Based on the 1993 novel by Irvine Welsh\nand inspired by the stage production of the same name,\nthe film was released in the United Kingdom on 23\nFebruary 1996.",
+	  "text2": "The film follows a group of heroin addicts in an\neconomically depressed area of Edinburgh, led by a mentally ill\nand violent psychopathic narcissist who allows their life of crime,\nand their passage through life. Themes in the film include\ndrug addiction and urban poverty and squalor in Edinburgh.",
+	  "img1": "res://assets/dvd/covers/train2.jpg",
+	  "img2": "res://assets/dvd/covers/train3.jpg"
+	},
+	"15": {
+	  "name": "The Good, The Bad and The Ugly",
+	  "cover": "res://assets/dvd/covers/ugly1.jpg",
+	  "text1": "Per Wikipedia: The Good, the Bad and the Ugly (Italian:\nIl buono, il brutto, il cattivo, lit. 'The good, the\nugly, the bad') is a 1966 Italian epic spaghetti Western\nfilm directed by Sergio Leone and starring Clint Eastwood as\nthe Good, Lee Van Cleef as the Bad, and Eli\nWallach as the Ugly. Its screenplay was written by Age\n& Scarpelli, Luciano Vincenzoni, and Leone, based on a story\nby Vincenzoni and Leone. Director of photography Tonino Delli Colli\nwas responsible for the film's sweeping Techniscope cinematography, and Ennio\nMorricone composed the film's score.",
+	  "text2": "In the American Southwest during the Civil War, a mercenary\nknown as Angel Eyes interrogates a former Confederate soldier, Stevens,\nto learn the alias of a man who stole a\nstash of Confederate gold. Stevens reveals the man's alias, Bill\nCarson, and attempts to bribe Angel Eyes to kill his\nemployer before drawing on him. Angel Eyes kills him and,\nreturning to his employer, kills him as well.",
+	  "img1": "res://assets/dvd/covers/ugly2.jpg",
+	  "img2": "res://assets/dvd/covers/ugly3.jpg"
 	}
+  }
 }
