@@ -6,6 +6,7 @@ func _ready() -> void:
 	var quiz = get_node("/root/Quiz")
 	var current_q = Quiz.shuffled[quiz.current]
 	
+	$num.text = "Question %s" % [str(quiz.current + 1)]
 	$q.text = current_q["question"]
 	
 	
