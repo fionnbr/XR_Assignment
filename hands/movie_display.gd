@@ -71,11 +71,13 @@ func _ready() -> void:
 				show.look_at_from_position(show.position, Vector3.ZERO, Vector3.UP)
 				show.rotate_y(PI)
 				
-				if i == 0:
+				if i == 2:
 					show.text = dvd.text1
 				else:
 					show.text = dvd.text2
-
+				
+				show.font_size = 12
+				show.outline_size = 12
 				add_child(show)
 				
 	pass # Replace with function body.
