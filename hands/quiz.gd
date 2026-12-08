@@ -99,7 +99,6 @@ func _process(delta: float) -> void:
 func start_quiz(path: String):
 	
 	Quiz.current = 0
-	Quiz.score = 0
 	
 	Quiz.shuffled = Quiz.questions.duplicate()
 	Quiz.shuffled.shuffle()
