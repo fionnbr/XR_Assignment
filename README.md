@@ -11,10 +11,26 @@ Video: [![YouTube](http://img.youtube.com/vi/J2kHSSFA4NU/0.jpg)](https://www.you
 [![YouTube](http://img.youtube.com/vi/J2kHSSFA4NU/0.jpg)](https://www.youtube.com/watch?v=J2kHSSFA4NU)
 
 # Description of the project
-Movie Learning App
+Found Footage is an XR app created to teach users about films. It uses XR interaction to display information to users and features a multiple choice quiz with a pool of questions that will help users to retain what they've learned in the app.
 
 # Instructions for use
+This app is controlled using hand tracking adapted from the Godó Hands project that was shown to us in class.
 
+1. On lauch, the user is presented with the main menu. This consists of the title and a button for the quiz mode of the game and the learning mode of the game. The user can press these buttons with their index finger.
+
+2. If the user presses the "Learn" button, they will be brought to the learning scene of the game. They will be presented with a "Menu" button that returns them to the Main Menu and a Bookshelf. The Bookshelf contains 15 DVDs with titles and covers.
+
+3. Users can pick up a DVD of their choice usising their index finger, which will attach the dvd to their hand.
+
+4. Holding a DVD will take the user to a scene where text and images related to the film they picked up will be displayed around them in a circle.
+
+5. When ready to leave, the user can do a thumbs up gesture with the hand that holds the book to return it to the shelf.
+
+6. If the user presses the "Test" button, they will be taken to the quiz scene. They are presented with a button to start the quiz.
+
+7. A series of 10 Questions out of a pool of 15 will be given to the user with A, B, C and D answers. They must try to select 10 correct answers.
+
+8. After the user finishes the 10th question, they are returned to the main quiz scene and their highscore on the quiz is displayed.
 
 # How it works
 
@@ -27,12 +43,25 @@ Movie Learning App
 | MyClass2.cs | From [reference]() |
 
 # References
-* Item 1
-* Item 2
+* [XR26 Repo](https://github.com/skooter500/xr26) (Tank Game in particular)
+* [Godó Hands] (https://github.com/skooter500/hands)
+* [Source on how Multi Choice Quizzes help in retaining information] (https://researchschool.org.uk/durrington/news/how-effective-is-multiple-choice-quizzing-a-very-effective-b-effective-c-ineffective)
+* [Wikipedia] (https://www.wikipedia.org/)
+* [Wood Shader I used for Bookshelf] (https://godotshaders.com/shader/procedural-grain-wood-shader/)
+* [App Icon] (https://www.svgrepo.com/svg/522195/movie-recorder)
+* [The Bookshelf in my room I took inspriation from] (https://www.ikea.com/ie/en/p/billy-bookcase-oak-effect-90477385/#content)
+* [Godot Tutorial] (https://www.youtube.com/@Brackeys)
+* [Claude] (https://claude.ai/login) Prompt: "Could you add a newline \n after every 10th word in the text1 and text2 keys of each element of this JSON array?" Used Claude to format my text strings properly because they were very long and there was about 30 of them.
 
 # What I am most proud of in the assignment
+I'm really proud of how the learning mode of my XR game turned out. The idea of information about a dvd popping up all around a user when they pick one up came into my head when we were discussing the project in class and were shown some examples of projects from past years. I'm a big fan of films and I have a bit of a physical media collection, I think I've made a fun XR replica of that experience. I love the model of the bookshelf I made myself using CSGBoxes. I'm proud that I was able to get a version of it completed in the span of this semester. One regret I have is that I wasn't able to incorporate video clips in with the text and images. I ran into issues with github upload limits for downloaded videos and an extension I found for youtube links, so I had to drop it to focus on getting the project functional in time. If I were to return to the project in the future, which I probably will, I had a lot of fun, thats something I would address. I'd also think theres a possibility to expand the project into displaying info of real dvds in XR, using computer vision to read the titles.
 
 # What I learned
+I would say the main thing I learned working on the project was how to manage and swap between scenes in Godot. I created my own function to load a given scene and free the current scene.
+
+Using the Tank Game example as a reference, I discovered how to instantiate multiple copies of scenes within a scene, these being the DVDs in the Bookshelf. I had to write my own code to give each of these DVDs their own attributes, such as title and the paths to the images that are to be displayed when a user picks up a DVD.
+
+I also had to examine how the HoloButton and left/right hand from the Godó Hands project worked in order to adapt them to work for use in my game. I attached metadata to the buttons and added new code into the button.gd script so they could be used to swap players between scenes.
 
 # Proposal submitted earlier can go here:
 
