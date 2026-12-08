@@ -124,5 +124,5 @@ func next_question():
 		#updates the highscore
 		if Quiz.score > Quiz.record:
 			Quiz.record = Quiz.score
-			
+		Quiz.score = 0
 		get_tree().root.get_node("root").load_scene(end)
