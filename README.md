@@ -6,9 +6,10 @@ Student Number: C23353086
 
 Class Group: TU856
 
-Video: [![YouTube](http://img.youtube.com/vi/J2kHSSFA4NU/0.jpg)](https://www.youtube.com/watch?v=J2kHSSFA4NU)
+Video: 
 
-[![YouTube](http://img.youtube.com/vi/J2kHSSFA4NU/0.jpg)](https://www.youtube.com/watch?v=J2kHSSFA4NU)
+[![YouTube](https://www.youtube.com/watch?v=W3vFVPRF3PE)
+
 
 # Description of the project
 Found Footage is an XR app created to teach users about films. It uses XR interaction to display information to users and features a multiple choice quiz with a pool of questions that will help users to retain what they've learned in the app.
