@@ -18,19 +18,44 @@ This app is controlled using hand tracking adapted from the Godó Hands project 
 
 1. On lauch, the user is presented with the main menu. This consists of the title and a button for the quiz mode of the game and the learning mode of the game. The user can press these buttons with their index finger.
 
+[img1](images/demo1.jpg)
+
 2. If the user presses the "Learn" button, they will be brought to the learning scene of the game. They will be presented with a "Menu" button that returns them to the Main Menu and a Bookshelf. The Bookshelf contains 15 DVDs with titles and covers.
+
+[img2](images/demo14.jpg)
+
 
 3. Users can pick up a DVD of their choice usising their index finger, which will attach the dvd to their hand.
 
+[img3](images/demo9.jpg)
+
+[img4](images/demo10.jpg)
+
+
 4. Holding a DVD will take the user to a scene where text and images related to the film they picked up will be displayed around them in a circle.
+
+[img5](images/demo1.jpg)
+
 
 5. When ready to leave, the user can do a thumbs up gesture with the hand that holds the book to return it to the shelf.
 
-6. If the user presses the "Test" button, they will be taken to the quiz scene. They are presented with a button to start the quiz.
+[img6](images/demo12.jpg)
+
+
+6. If the user presses the "Quiz" button, they will be taken to the quiz scene. They are presented with a button to start the quiz.
+
+[img7](images/demo15.jpg)
+
 
 7. A series of 10 Questions out of a pool of 15 will be given to the user with A, B, C and D answers. They must try to select 10 correct answers.
 
+[img8](images/demo16.jpg)
+
+
 8. After the user finishes the 10th question, they are returned to the main quiz scene and their highscore on the quiz is displayed.
+
+[img9](images/demo18.jpg)
+
 
 # How it works
 
