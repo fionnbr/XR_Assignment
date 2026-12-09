@@ -29,12 +29,10 @@ This app is controlled using hand tracking adapted from the Godó Hands project 
 
 ![img3](images/demo9.jpg)
 
-![img4](images/demo10.jpg)
-
-
 4. Holding a DVD will take the user to a scene where text and images related to the film they picked up will be displayed around them in a circle.
 
-![img5](images/demo1.jpg)
+
+![img4](images/demo10.jpg)
 
 
 5. When ready to leave, the user can do a thumbs up gesture with the hand that holds the book to return it to the shelf.
