@@ -18,7 +18,7 @@ This app is controlled using hand tracking adapted from the Godó Hands project 
 
 1. On lauch, the user is presented with the main menu. This consists of the title and a button for the quiz mode of the game and the learning mode of the game. The user can press these buttons with their index finger.
 
-![img1](images/demo1.jpg)
+![img1](images/demo2.jpg)
 
 2. If the user presses the "Learn" button, they will be brought to the learning scene of the game. They will be presented with a "Menu" button that returns them to the Main Menu and a Bookshelf. The Bookshelf contains 15 DVDs with titles and covers.
 
