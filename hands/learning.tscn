@@ -76,11 +76,11 @@ func _on_area_exited(area: Area3D) -> void:
 [node name="learning" type="Node3D" unique_id=623021817]
 
 [node name="bookcase" parent="." unique_id=629653525 instance=ExtResource("1_chhvr")]
-transform = Transform3D(-0.0039466955, 0, -0.9999922, 0, 1, 0, 0.9999922, 0, -0.0039466955, 0.9275056, 0, 0)
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 0, -0.15, -1.5)
 script = ExtResource("2_usdwm")
 
 [node name="learn" parent="." unique_id=1119412009 instance=ExtResource("2_72wtd")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.034977674, 0.18707794, -0.27337942)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, -0.1, -0.7)
 script = SubResource("GDScript_87aog")
 metadata/button_value = "res://hands/menu.tscn"
 

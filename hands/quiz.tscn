@@ -8,7 +8,7 @@
 script = ExtResource("1_f6dxi")
 
 [node name="learn" parent="." unique_id=1119412009 instance=ExtResource("1_r0dpp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2527948, 0.13942042, -0.2442959)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.65, -0.01, -0.7)
 metadata/button_value = "res://hands/menu.tscn"
 
 [node name="Label3D" type="Label3D" parent="learn" unique_id=1486810485]
@@ -18,7 +18,7 @@ font_size = 10
 outline_size = 10
 
 [node name="start" parent="." unique_id=1285981479 instance=ExtResource("1_r0dpp")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20666075, 0.13942042, -0.2442959)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.25, -0.01, -0.7)
 metadata/button_value = "res://hands/question.tscn"
 
 [node name="Label3D" type="Label3D" parent="start" unique_id=1192988935]
@@ -28,7 +28,8 @@ font_size = 10
 outline_size = 10
 
 [node name="highscore" type="Label3D" parent="." unique_id=1374777431]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.032563657, 0.057738245, -0.26017514)
-font_size = 10
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.95, -0.15, -0.7)
+text = "This is where the high score will go"
+font_size = 8
 outline_size = 10
 script = ExtResource("3_r2saa")

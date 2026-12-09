@@ -6,37 +6,31 @@
 [node name="menu" type="Node3D" unique_id=158736420]
 
 [node name="learn" parent="." unique_id=1836172881 instance=ExtResource("1_wx8nc")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35073173, 0, -0.48942775)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.25, -0.1, -0.7)
 metadata/button_value = "res://hands/learning.tscn"
 
-[node name="test" parent="." unique_id=1988892392 instance=ExtResource("1_wx8nc")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.020800903, 0, -0.49851513)
-metadata/button_value = "res://hands/quiz.tscn"
-
-[node name="label4" parent="." unique_id=312597088 instance=ExtResource("2_pwn8x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35123777, 0.06802264, -0.49143922)
+[node name="label4" parent="learn" unique_id=312597088 instance=ExtResource("2_pwn8x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.07, 0)
 modulate = Color(6.4360003, 6.4360003, 6.4360003, 0.792)
 text = "LEARN"
 outline_size = 10
 horizontal_alignment = 1
 
-[node name="label5" parent="." unique_id=70080243 instance=ExtResource("2_pwn8x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.019355774, 0.06802264, -0.49143922)
+[node name="test" parent="." unique_id=1988892392 instance=ExtResource("1_wx8nc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, -0.1, -0.7)
+metadata/button_value = "res://hands/quiz.tscn"
+
+[node name="label5" parent="test" unique_id=70080243 instance=ExtResource("2_pwn8x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.07, 0)
 modulate = Color(6.4360003, 6.4360003, 6.4360003, 0.792)
-text = "TEST
+text = "QUIZ
 "
 outline_size = 10
 horizontal_alignment = 1
 
-[node name="label3" parent="." unique_id=1451315953 instance=ExtResource("2_pwn8x")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.28142488, 0.2808963, -0.49108338)
+[node name="title" parent="." unique_id=1451315953 instance=ExtResource("2_pwn8x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.14, 0.18, -0.7)
 modulate = Color(6.1901917, 5.06066, 6.4360003, 0.792)
 text = "Found Footage"
-font_size = 66
+font_size = 88
 outline_size = 10
-
-[node name="label" type="Label3D" parent="." unique_id=209440757]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.251988)
-
-[node name="label2" type="Label3D" parent="." unique_id=384136158]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.786191)

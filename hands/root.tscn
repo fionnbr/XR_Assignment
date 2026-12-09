@@ -2,8 +2,6 @@
 
 [ext_resource type="Script" uid="uid://c1emkxk3iqs10" path="res://hands/found_footage.gd" id="1_bdjau"]
 [ext_resource type="Script" uid="uid://dpam5xwxbmwcv" path="res://hands/recieve_signals.gd" id="2_6akhm"]
-[ext_resource type="PackedScene" uid="uid://bo3p0qs3gk7ji" path="res://hands/analog.tscn" id="3_40ipa"]
-[ext_resource type="PackedScene" uid="uid://gv263vu7wvna" path="res://hands/godot_plushy.tscn" id="4_h4wto"]
 [ext_resource type="PackedScene" uid="uid://0bo7t8ydrg2d" path="res://hands/quiz.tscn" id="5_r7uel"]
 [ext_resource type="PackedScene" uid="uid://cbqs0s3jw6hku" path="res://hands/menu.tscn" id="6_l12dh"]
 [ext_resource type="PackedScene" uid="uid://daau5eux8smmy" path="res://hands/learning.tscn" id="7_llkvl"]
@@ -198,12 +196,6 @@ script = ExtResource("1_bdjau")
 
 [node name="recieve_signals" type="Node" parent="content" unique_id=624172061]
 script = ExtResource("2_6akhm")
-
-[node name="analog" parent="content" unique_id=161052755 instance=ExtResource("3_40ipa")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.384338, -0.0046572834, -0.49118236)
-
-[node name="godot_plushy" parent="content" unique_id=1896223643 instance=ExtResource("4_h4wto")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9041696, 0.19271566, -0.47864187)
 
 [node name="quiz" parent="content" unique_id=1616884629 instance=ExtResource("5_r7uel")]
 

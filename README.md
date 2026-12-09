@@ -34,6 +34,8 @@ This app is controlled using hand tracking adapted from the Godó Hands project 
 
 # How it works
 
+
+I tried to create answers based on the [this source](https://researchschool.org.uk/durrington/news/how-effective-is-multiple-choice-quizzing-a-very-effective-b-effective-c-ineffective) to help users deduce the answers. I provided answers that they could rule out using logic, i.e. Zendaya, who wasn't even born yet, for the protagonist of Alien, alongside more competetive ones i.e. actresses that are around the same age/from the same era as Sigourney Weaver. This forces users to recall what they've learned to reason why an answer must be correct or incorrect.
 # List of classes/assets in the project
 
 | Class/asset | Source |
