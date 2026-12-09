@@ -8,7 +8,7 @@ Class Group: TU856
 
 Video: 
 
-[![YouTube](images/thumbnail.png)(https://www.youtube.com/watch?v=W3vFVPRF3PE)
+![YouTube](http://img.youtube.com/vi/W3vFVPRF3PE/0.jpg)(https://www.youtube.com/watch?v=W3vFVPRF3PE)
 
 
 # Description of the project
