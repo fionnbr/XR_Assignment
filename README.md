@@ -57,16 +57,52 @@ This app is controlled using hand tracking adapted from the Godó Hands project 
 
 
 # How it works
+The base of this project was the Godó Hands project by Bryan Duggan. This game prominently uses adapated versions of the XR Hands and HoloButtons, as well as an altered main scene from that project. A great headstart for interactions in XR.
 
+The 3 main scenes of this project are the main menu, the learning mode and the quiz mode. 
 
 I tried to create answers based on the [this source](https://researchschool.org.uk/durrington/news/how-effective-is-multiple-choice-quizzing-a-very-effective-b-effective-c-ineffective) to help users deduce the answers. I provided answers that they could rule out using logic, i.e. Zendaya, who wasn't even born yet, for the protagonist of Alien, alongside more competetive ones i.e. actresses that are around the same age/from the same era as Sigourney Weaver. This forces users to recall what they've learned to reason why an answer must be correct or incorrect.
 # List of classes/assets in the project
 
 | Class/asset | Source |
 |-----------|-----------|
-| MyClass.cs | Self written |
-| MyClass1.cs | Modified from [reference]() |
-| MyClass2.cs | From [reference]() |
+| analog.gd | Unused, from [Godó Hands](https://github.com/skooter500/hands) |
+| analog.tscn | Unused, from [Godó Hands](https://github.com/skooter500/hands) |
+| audio.gd | Self written |
+| audio.tscn | Self written |
+| bookcase.gd | Self written |
+| bookcase.tscn | Self written |
+| button.gd | From [Godó Hands](https://github.com/skooter500/hands) |
+| button.tscn | From [Godó Hands](https://github.com/skooter500/hands)) |
+| button_quiz.gd | Modified from [Godó Hands](https://github.com/skooter500/hands) |
+| dvd.gd | Self written |
+| dvd.tscn | Self written |
+| found_footage.gd | Self written |
+| godó_hands.tscn | From [Godó Hands](https://github.com/skooter500/hands) |
+| godot_dude.tscn | Unused, from [Godó Hands](https://github.com/skooter500/hands) |
+| godot_plushy.tscn | Unused, from [Godó Hands](https://github.com/skooter500/hands) |
+| hand.gd | Modified from [Godó Hands](https://github.com/skooter500/hands) |
+| highscore.gd | Self Written |
+| label.tscn| Unused, from[Godó Hands](https://github.com/skooter500/hands) |
+| learning.tscn | Self written |
+| menu.tscn | Self written |
+| movie_display.tscn | Self written |
+| movie_display.gd | Self written |
+| question.gd | Self written |
+| question.tscn | Self written |
+| recieve_signals.gd | Unused, from [Godó Hands](https://github.com/skooter500/hands) |
+| right_hand.gd | Self written |
+| root.tscn| Modified from [Godó Hands](https://github.com/skooter500/hands) |
+| tip.tscn | From [Godó Hands](https://github.com/skooter500/hands) |
+| xr_camera_3d.gd | From [Godó Hands](https://github.com/skooter500/hands) |
+| ____1.jpg - ___3.jpg | From Google Images |
+| movie-recorder-svgrepo-com.svg | Modified from [SVG Repo](https://www.svgrepo.com/svg/522195/movie-recorder) |
+| wood.gdshader | From [Godot Shaders](https://godotshaders.com/shader/procedural-grain-wood-shader/) |
+| Barlow-Black.ttf | From [Font2U](https://fonts2u.com/barlow-black.font) |
+| boom_sfx.mp3 | Self Mase |
+| buzz_sfx.mp3 | Self Made |
+| ding_sfx.mp3 | Self Mase |
+All remaining unspecified assets can be assumed to be from [Godó Hands](https://github.com/skooter500/hands)
 
 # References
 * [XR26 Repo](https://github.com/skooter500/xr26) - Tank Game in particular
