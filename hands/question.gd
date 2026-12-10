@@ -33,9 +33,9 @@ func answer(question: String):
 	# if the question is correct the score for the current quiz increases by 1
 	if int(question) == current_q["correct"]:
 		Quiz.score += 1
-		#positive sfx plays
+		Audio.sfx_ding()# positive sfx plays
 	else:
-		pass #negetive sfx plays
+		Audio.sfx_buzz()# negetive sfx plays
 	
 	quiz.next_question() #the quiz continues to the next question
 	pass

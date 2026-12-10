@@ -9,6 +9,7 @@ func _on_hand_pose_detector_pose_started(p_name: String):
 	
 	#checks if user has done a thumbs up to drop the dvd now 
 	if gesture == "ThumbsUp":
+		Audio.sfx_boom() # added this because it seemed fun
 		drop_dvd()
 		
 	pass # Replace with function body.
