@@ -19,7 +19,7 @@ var questions = [
 		"correct" : 2
 	},
 	{
-		"question" : "How many members in The Fellowship of The Ring",
+		"question" : "How many members are in The Fellowship of The Ring",
 		"answers" : ["7", "11", "4", "9"],
 		"correct" : 3
 	},
@@ -29,7 +29,7 @@ var questions = [
 		"correct" : 2
 	},
 	{
-		"question" : "The name of the painting stolen in the Grand Budapest Hotel?",
+		"question" : "The name of the painting stolen in The Grand Budapest Hotel?",
 		"answers" : ["Boy With Apple", "Mona Lisa", "Girl With Pearl", "Child with Spoon"],
 		"correct" : 0
 	},
@@ -64,7 +64,7 @@ var questions = [
 		"correct" : 0
 	},
 	{
-		"question" : "What is the artist of this film well known for?",
+		"question" : "What is the artist of Angel's EGg well known for?",
 		"answers" : ["Final Fantasy", "GTA", "Mario", "Minecraft"],
 		"correct" : 0
 	},

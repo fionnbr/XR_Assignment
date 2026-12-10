@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dxsojq1ufkty1"]
+
+[ext_resource type="AudioStream" uid="uid://bldbtgltfdknr" path="res://assets/ding_sfx.mp3" id="1_eb3il"]
+[ext_resource type="Script" uid="uid://dlc8b5gwsb0al" path="res://footage/audio.gd" id="1_m2p0h"]
+[ext_resource type="AudioStream" uid="uid://c7gkw2h442wpp" path="res://assets/buzz_sfx.mp3" id="2_m2p0h"]
+[ext_resource type="AudioStream" uid="uid://dswh5g3qf8laf" path="res://assets/boom_sfx.mp3" id="3_pqjoj"]
+
+[node name="Audio" type="Node3D" unique_id=475629842]
+process_mode = 3
+script = ExtResource("1_m2p0h")
+
+[node name="ding" type="AudioStreamPlayer" parent="." unique_id=374494822]
+stream = ExtResource("1_eb3il")
+
+[node name="buzz" type="AudioStreamPlayer" parent="." unique_id=162424967]
+stream = ExtResource("2_m2p0h")
+
+[node name="boom" type="AudioStreamPlayer" parent="." unique_id=7540954]
+stream = ExtResource("3_pqjoj")
