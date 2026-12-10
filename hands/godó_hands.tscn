@@ -2,10 +2,7 @@
 
 [ext_resource type="Script" uid="uid://c1emkxk3iqs10" path="res://hands/found_footage.gd" id="1_7x46j"]
 [ext_resource type="PackedScene" uid="uid://cf4fvq6d5wdue" path="res://hands/label.tscn" id="2_2of5o"]
-[ext_resource type="Script" uid="uid://dpam5xwxbmwcv" path="res://hands/recieve_signals.gd" id="3_a0joh"]
-[ext_resource type="PackedScene" uid="uid://bo3p0qs3gk7ji" path="res://hands/analog.tscn" id="4_7x46j"]
 [ext_resource type="PackedScene" uid="uid://0bo7t8ydrg2d" path="res://hands/quiz.tscn" id="5_i4n1a"]
-[ext_resource type="PackedScene" uid="uid://gv263vu7wvna" path="res://hands/godot_plushy.tscn" id="5_rno2n"]
 [ext_resource type="PackedScene" uid="uid://cbqs0s3jw6hku" path="res://hands/menu.tscn" id="6_2sspw"]
 [ext_resource type="Script" uid="uid://ox8smfnahvcm" path="res://hands/xr_camera_3d.gd" id="6_i4n1a"]
 [ext_resource type="Script" uid="uid://e0tg3ajyvad4" path="res://hands/hand.gd" id="7_2sspw"]
@@ -193,17 +190,6 @@ ambient_light_color = Color(1, 1, 1, 1)
 script = ExtResource("1_7x46j")
 
 [node name="content" type="Node3D" parent="." unique_id=351446812]
-
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="content" unique_id=1727792791]
-
-[node name="recieve_signals" type="Node" parent="content" unique_id=624172061]
-script = ExtResource("3_a0joh")
-
-[node name="analog" parent="content" unique_id=161052755 instance=ExtResource("4_7x46j")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.384338, -0.0046572834, -0.49118236)
-
-[node name="godot_plushy" parent="content" unique_id=1896223643 instance=ExtResource("5_rno2n")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9041696, 0.19271566, -0.47864187)
 
 [node name="quiz" parent="content" unique_id=1616884629 instance=ExtResource("5_i4n1a")]
 

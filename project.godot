@@ -17,6 +17,7 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 config/name="Found Footage"
 run/main_scene="uid://yy16rpwuvkb"
 config/features=PackedStringArray("4.7", "Mobile")
+config/icon="uid://b28yml6mucb30"
 
 [audio]
 
@@ -28,6 +29,7 @@ driver/enable_input=true
 XRToolsUserSettings="*uid://bqgb8i74tm0t"
 XRToolsRumbleManager="*uid://by853dk86g1qw"
 Quiz="*uid://d22nblo5mx4nh"
+Audio="*uid://dxsojq1ufkty1"
 
 [debug_draw_3d]
 

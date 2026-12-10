@@ -7,6 +7,7 @@ func _on_hand_pose_detector_pose_started(p_name: String):
 	gesture = p_name
 	$label.text = gesture
 	
+	#checks if user has done a thumbs up to drop the dvd now 
 	if gesture == "ThumbsUp":
 		drop_dvd()
 		
@@ -22,9 +23,11 @@ func _on_hand_pose_detector_pose_ended(p_name: String) -> void:
 func drop_dvd():
 	var root = get_tree().root.get_node("root")
 	
+	#returns if user isn't holding a dvd
 	if current_dvd == null:
 		return
 	
+	#frees the dvd from the scene and returns the user to the bookcase
 	current_dvd.queue_free()
 	current_dvd = null
 	root.load_scene(load("res://hands/learning.tscn") as PackedScene)  

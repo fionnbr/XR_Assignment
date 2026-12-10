@@ -1,6 +1,6 @@
 extends Node3D
 
-
+#audiostreamplayer nodes
 @onready var boom = $boom
 @onready var ding = $ding
 @onready var buzz = $buzz
@@ -14,6 +14,7 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	pass
 
+#plays the sfx when called
 func sfx_boom():
 	boom.play()
 	

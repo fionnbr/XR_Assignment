@@ -1,12 +1,12 @@
 extends Node3D
 
-@export var record = -1
-@export var max = 10
-@export var current = 0
-@export var score = 0
-var selected = false
-var released = true
+# This scene is autoloaded so the highscore can persist while the user is playing
+@export var record = -1 # users record
+@export var max = 10 # max questions in a game
+@export var current = 0 #current question
+@export var score = 0 #curuent score
 
+# json containing 15 questions, with 4 aswers and a number 0-3 that indicates the correct answer
 var questions = [
 	{
 		"question" : "What is Digger Rockwell's job in the film Digger?",
@@ -85,6 +85,7 @@ var questions = [
 	},
 ]
 
+# contains a shuffled subset of the questions
 var shuffled = []
 
 # Called when the node enters the scene tree for the first time.
@@ -96,14 +97,21 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	pass
 
+# function is passed the question scene
 func start_quiz(path: String):
 	
+	#resets the current question to the first
 	Quiz.current = 0
 	
+	# the list of 15 questions is copied, shuffled and sliced to only have 10 questions
 	Quiz.shuffled = Quiz.questions.duplicate()
 	Quiz.shuffled.shuffle()
 	Quiz.shuffled.slice(0, 10)
 	
+	# await is used to delay the next question to avoid accidental button presses
+	await get_tree().create_timer(2.5)
+	
+	# the game swaps to the question scene
 	var new_scene = load(path) as PackedScene
 	
 	get_tree().root.get_node("root").load_scene(new_scene)
@@ -111,18 +119,19 @@ func start_quiz(path: String):
 	pass
 
 func next_question():
-	await get_tree().create_timer(3.0)
-	current += 1
+	
+	current += 1 #current moves to the next question
 	
 	var next = load("res://hands/question.tscn") as PackedScene
 	var end = load("res://hands/quiz.tscn") as PackedScene
 	
+	# the next question will be loaded until 10 questions have been completed
 	if current < max:
 		get_tree().root.get_node("root").load_scene(next)
 	else:
 		
-		#updates the highscore
+		#evaluates the high score against current score and updates the highscore if the current is greater
 		if Quiz.score > Quiz.record:
 			Quiz.record = Quiz.score
-		Quiz.score = 0
-		get_tree().root.get_node("root").load_scene(end)
+		Quiz.score = 0 # current score is reset
+		get_tree().root.get_node("root").load_scene(end) #user is taken back to the main quiz scene

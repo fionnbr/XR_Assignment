@@ -5,7 +5,9 @@ extends Node3D
 func _ready() -> void:
 	var quiz = get_node("/root/Quiz")
 	var current_q = Quiz.shuffled[quiz.current]
+	#the current question from the shuffled array is assigned
 	
+	# Labels in the scene are filled out with the Question and the 4 answer choices
 	$num.text = "Question %s" % [str(quiz.current + 1)]
 	$q.text = current_q["question"]
 	
@@ -28,9 +30,13 @@ func answer(question: String):
 	var quiz = get_node("/root/Quiz")
 	var current_q = Quiz.shuffled[quiz.current]
 	
+	# if the question is correct the score for the current quiz increases by 1
 	if int(question) == current_q["correct"]:
 		Quiz.score += 1
+		#positive sfx plays
+	else:
+		pass #negetive sfx plays
 	
-	quiz.next_question()	
+	quiz.next_question() #the quiz continues to the next question
 	pass
  

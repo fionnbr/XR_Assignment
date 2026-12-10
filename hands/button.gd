@@ -42,14 +42,18 @@ func _on_area_entered(area: Area3D) -> void:
 
 			$MeshInstance3D.get_surface_override_material(0).albedo_color = out_color 
 	
-	
+	#each button has metadata that stores the path of the scene it takes the user to
 	var path = get_meta("button_value")
 	
+	# 
 	if path != "res://hands/question.tscn":
+		
+		# the path is loaded as a scene and used to swap to that new scene
 		var new_scene = load(path) as PackedScene
 		
 		get_tree().root.get_node("root").load_scene(new_scene)
 	
+	# when the start quiz button is pressed the quiz function is run instead
 	else:
 		get_parent().start_quiz(path)
 	

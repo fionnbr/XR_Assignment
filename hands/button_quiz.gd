@@ -1,5 +1,5 @@
 class_name HoloButton2
-
+# Version of the HoloButton for the Quiz
 extends Area3D
 
 var in_color:Color
@@ -54,16 +54,18 @@ func _on_area_entered(area: Area3D) -> void:
 	
 	#quiz.released = false
 	
+	# either A,B,C or D
 	var answer = get_meta("button_value")
 	
+	#stops user from pressing 2 buttons in succession
 	await area_entered
 	
+	# checks the answer against the correct one
 	get_parent().answer(answer)
 	
 
 
 func _on_area_exited(area: Area3D) -> void:
-	var quiz = get_node("/root/Quiz")
 	
 	if not area.is_in_group("finger_tip"):
 		return
@@ -71,5 +73,4 @@ func _on_area_exited(area: Area3D) -> void:
 		$MeshInstance3D.get_surface_override_material(0).albedo_color = out_color	
 		state = false
 		value_changed.emit(state)
-	#quiz.released = true
 	pass # Replace with function body.
