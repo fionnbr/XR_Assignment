@@ -186,6 +186,21 @@ background_mode = 1
 ambient_light_source = 2
 ambient_light_color = Color(1, 1, 1, 1)
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rno2n"]
+vertex_color_use_as_albedo = true
+
+[sub_resource type="SphereMesh" id="SphereMesh_cvdvv"]
+radius = 0.125
+height = 0.1
+
+[sub_resource type="Curve" id="Curve_2sspw"]
+_limits = [-360.0, 360.0, 0.0, 1.0]
+_data = [Vector2(0.11375661, 338.94736), 0.0, 0.0, 0, 0, Vector2(0.27513227, -360), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Gradient" id="Gradient_x7nt5"]
+offsets = PackedFloat32Array(0, 0.9907407)
+
 [node name="root" type="Node3D" unique_id=1496378130]
 script = ExtResource("1_7x46j")
 
@@ -347,6 +362,22 @@ shape = SubResource("WorldBoundaryShape3D_307sh")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=625995929]
 environment = SubResource("Environment_c4jos")
+
+[node name="explosion" type="CPUParticles3D" parent="." unique_id=662495785]
+layers = 3
+material_override = SubResource("StandardMaterial3D_rno2n")
+emitting = false
+amount = 20
+one_shot = true
+fixed_fps = 60
+mesh = SubResource("SphereMesh_cvdvv")
+emission_shape = 1
+emission_sphere_radius = 0.2
+gravity = Vector3(0, 1.7, 0)
+angular_velocity_curve = SubResource("Curve_2sspw")
+scale_amount_min = 0.0
+color = Color(0.7835835, 0.29273123, 0.06687194, 1)
+color_ramp = SubResource("Gradient_x7nt5")
 
 [connection signal="pose_ended" from="XROrigin3D/left/HandPoseDetector" to="XROrigin3D/left" method="_on_hand_pose_detector_pose_ended"]
 [connection signal="pose_started" from="XROrigin3D/left/HandPoseDetector" to="XROrigin3D/left" method="_on_hand_pose_detector_pose_started"]

@@ -10,6 +10,10 @@ func _on_hand_pose_detector_pose_started(p_name: String):
 	#checks if user has done a thumbs up to drop the dvd now 
 	if gesture == "ThumbsUp":
 		Audio.sfx_boom() # added this because it seemed fun
+		var explo = $"../../explosion" #the explosion CPUParticles3D node
+		#Explosition is set at the pos and is set to emit
+		explo.global_position = self.global_position
+		explo.restart()
 		drop_dvd()
 		
 	pass # Replace with function body.

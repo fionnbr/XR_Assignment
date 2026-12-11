@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://jmq3kr1ojedt"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kmxf7"]
+vertex_color_use_as_albedo = true
+
+[sub_resource type="SphereMesh" id="SphereMesh_7rj46"]
+
+[sub_resource type="Curve" id="Curve_q7epf"]
+_limits = [-360.0, 360.0, 0.0, 1.0]
+_data = [Vector2(0.11375661, 338.94736), 0.0, 0.0, 0, 0, Vector2(0.27513227, -360), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Curve" id="Curve_vxas0"]
+_limits = [-200.0, 200.0, 0.0, 1.0]
+_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 1), 0.0, 0.0, 0, 0]
+point_count = 2
+
+[sub_resource type="Gradient" id="Gradient_l04k4"]
+offsets = PackedFloat32Array(0, 0.9907407)
+
+[node name="explosion" type="Node3D" unique_id=231543357]
+
+[node name="CPUParticles3D" type="CPUParticles3D" parent="." unique_id=1144009095]
+material_override = SubResource("StandardMaterial3D_kmxf7")
+fixed_fps = 60
+mesh = SubResource("SphereMesh_7rj46")
+emission_shape = 1
+emission_sphere_radius = 1.0
+gravity = Vector3(0, 1.7, 0)
+angular_velocity_curve = SubResource("Curve_q7epf")
+linear_accel_curve = SubResource("Curve_vxas0")
+scale_amount_min = 0.0
+color = Color(0.7835835, 0.29273123, 0.06687194, 1)
+color_ramp = SubResource("Gradient_l04k4")

@@ -78,7 +78,7 @@ Audio is a scene I created that is autoloaded by the app. It handles the sound e
 | hands/bookcase.gd | Self written |
 | hands/bookcase.tscn | Self written |
 | hands/button.gd | From [Godó Hands](https://github.com/skooter500/hands) |
-| hands/button.tscn | From [Godó Hands](https://github.com/skooter500/hands)) |
+| hands/button.tscn | From [Godó Hands](https://github.com/skooter500/hands) |
 | hands/button_quiz.gd | Modified from [Godó Hands](https://github.com/skooter500/hands) |
 | hands/dvd.gd | Self written |
 | hands/dvd.tscn | Self written |
@@ -106,6 +106,7 @@ Audio is a scene I created that is autoloaded by the app. It handles the sound e
 | assets/boom_sfx.mp3 | Self made |
 | assets/buzz_sfx.mp3 | Self made |
 | assets/ding_sfx.mp3 | Self made |
+| hands/explosion.gd  | Self made |
 
 All remaining unspecified assets can be assumed to be from [Godó Hands](https://github.com/skooter500/hands)
 

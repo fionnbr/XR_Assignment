@@ -15,6 +15,7 @@ enum BType {IN_OUT, TOGGLE}
 
 signal value_changed(new_value:bool)
 
+
 func _ready() -> void:
 	in_color = Color.from_hsv(randf(), 1, 1, 0.5)
 	out_color = Color.from_hsv(fmod(in_color.h + 0.5, 1.0), 1, 1, 0.5)	
@@ -42,10 +43,11 @@ func _on_area_entered(area: Area3D) -> void:
 
 			$MeshInstance3D.get_surface_override_material(0).albedo_color = out_color 
 	
+	
 	#each button has metadata that stores the path of the scene it takes the user to
 	var path = get_meta("button_value")
 	
-	# 
+	
 	if path != "res://hands/question.tscn":
 		
 		# the path is loaded as a scene and used to swap to that new scene
