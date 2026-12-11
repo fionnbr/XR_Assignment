@@ -64,7 +64,7 @@ var questions = [
 		"correct" : 0
 	},
 	{
-		"question" : "What is the artist of Angel's EGg well known for?",
+		"question" : "What is the artist of Angel's Egg well known for?",
 		"answers" : ["Final Fantasy", "GTA", "Mario", "Minecraft"],
 		"correct" : 0
 	},
